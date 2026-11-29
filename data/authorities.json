@@ -4711,7 +4711,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-28T18:08:30.329Z",
+    "lastUpdatedDate": "2026-11-29T15:51:47.218Z",
     "pinned": false,
     "notices": [
       {
@@ -4941,9 +4941,19 @@
     "category": "state",
     "officialLink": "https://ojee.nic.in/notices/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-28T18:12:31.701Z",
+    "lastUpdatedDate": "2026-11-29T15:56:08.822Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OJEE:d9099b526fbd215b",
+        "title": "Notice for ROUND 2 candidate’s MD/MS HOMEOPATHY AND AYURVEDA",
+        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/202611292073358613.pdf",
+        "date": "29/11/2026",
+        "sortTs": null,
+        "source": "OJEE",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-29T15:56:08.822Z"
+      },
       {
         "id": "OJEE:20544dc67a89238e",
         "title": "REPORTING SCHEDULE AND INSTRUCTIONS FOR PROVISIONAL ADMISSION TO (2nd ROUND) PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] FOR THE SESSION 2026-27",
@@ -5133,16 +5143,6 @@
         "source": "OJEE",
         "batchIndex": 1,
         "detectedAt": "2026-11-10T17:20:40.513Z"
-      },
-      {
-        "id": "OJEE:afd62484b8edf139",
-        "title": "Notice For Physically Challenged (PC)/PwBD Candidates wish to take part in the State Quota POSTGRADUATION COURSE [MD (Hom.)], POSTGRADUATION COURSE [MD/MS (Ayurvedic)]. counselling and Admission Proce",
-        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/202611091062133924.pdf",
-        "date": "09/11/2026",
-        "sortTs": null,
-        "source": "OJEE",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-09T18:36:38.260Z"
       },
       {
         "id": "DME Odisha:f7f24a0fac01aab8",
