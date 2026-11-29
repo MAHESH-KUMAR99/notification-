@@ -4711,9 +4711,21 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-29T15:51:47.218Z",
+    "lastUpdatedDate": "2026-11-29T22:36:34.880Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "af7f0af779bd6037",
+        "title": ": वर्ष 2026 - बीएससी नर्सिंग पाठ्यक्रम स्टेª राउण्ड आबंटन सूचना.....More",
+        "link": "https://www.cgdme.in/notice.php?id=2390",
+        "date": "29/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "titleEn": ": Year 2026 - B.Sc Nursing Course Stay Round Allotment Information.....More",
+        "titleLang": "hi",
+        "detectedAt": "2026-11-29T22:36:34.880Z"
+      },
       {
         "id": "6a5ebeab453e8792",
         "title": "27 Nov. 2026: छत्तीसगढ़ राज्य के दंत चिकित्सा स्नातकोत्तर (MDS) पाठ्यक्रम में प्रवेश वर्ष 2026 हेतु स्ट्रे वेकेंसी-2 आवंटन सूचना एवं आवंटन सूची.....More",
@@ -4919,18 +4931,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-09-12T14:19:50.831Z"
-      },
-      {
-        "id": "3cf0a003780f5a5b",
-        "title": "13 Sep. 2026 : वर्ष 2026 में एम.बी.बी.एस. पाठ्यक्रम उत्तीर्ण अनुबंधित छात्र-छात्राओं की शासकीय सेवा हेतु पदस्थापना संबंधी प्रथम मेरिट सूची एवं दावा/आपत्ति सूचना.....More",
-        "link": "https://www.cgdme.in/notice.php?id=2197",
-        "date": null,
-        "sortTs": 1789257600000,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "titleEn": "13 Sep. 2026: In the year 2026, M.B.B.S. First merit list and claim/objection information regarding posting for government service of contractual students who have passed the course.....More",
-        "titleLang": "hi",
-        "detectedAt": "2026-09-13T14:53:00.707Z"
       }
     ]
   },
