@@ -3655,9 +3655,29 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-28T18:12:41.529Z",
+    "lastUpdatedDate": "2026-12-01T06:48:07.039Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:de8948a15e2d98a7",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 2 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1P86dkIZG8-gjsfSPBLTNvN9WdlhFfKdI/view?usp=drivesdk",
+        "date": "30/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-01T06:48:07.039Z"
+      },
+      {
+        "id": "PG MEDICAL:de8948a15e2d98a7",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 2 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1P86dkIZG8-gjsfSPBLTNvN9WdlhFfKdI/view?usp=drivesdk",
+        "date": "30/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 410,
+        "detectedAt": "2026-12-01T06:48:07.039Z"
+      },
       {
         "id": "OVERALL:40eca0a31228f37e",
         "title": "NOTICE : ROUND 2 REGISTRATION AND SUBMISSION OF COURSE PREFERENCES & RESIGNATION OF ROUND 1 ADMITTED SEAT FOR PG MEDICAL (M.D./M.S) COURSES",
@@ -3836,26 +3856,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 403,
-        "detectedAt": "2026-11-26T15:44:05.494Z"
-      },
-      {
-        "id": "PG MEDICAL:8a4620e8110dabf6",
-        "title": "PIMS - REDUCED FEE STRUCTURE FOR PG MEDICAL COURSES",
-        "link": "https://drive.google.com/file/d/12KveSp3glRrCUXgJtaRxmThHzfmxOuxs/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 404,
-        "detectedAt": "2026-11-26T15:44:05.494Z"
-      },
-      {
-        "id": "PG DENTAL:64fcf0f384c490ec",
-        "title": "STRAY ROUND PROVISIONAL ALLOTMENT LIST OF PG DENTAL COURSES - (2026 - 2027)",
-        "link": "https://drive.google.com/file/d/1R9xmfDkBbgZm7JpLkRdCE9o7loPXBCxw/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 430,
         "detectedAt": "2026-11-26T15:44:05.494Z"
       },
       {
