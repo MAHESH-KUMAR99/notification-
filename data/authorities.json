@@ -3655,9 +3655,69 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-02T04:14:37.848Z",
+    "lastUpdatedDate": "2026-12-03T04:15:30.693Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:b9e71b52d70788db",
+        "title": "ROUND 2 ELIGIBLE CANDIDATES LIST FOR NEET-PG MEDICAL (M.D./M.S.) ADMISSIONS (2026 - 2027)",
+        "link": "https://centacpuducherry.in/htmlpages/2026/PgMedical_2026/Round_2_eligible_list.html",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-03T04:15:30.693Z"
+      },
+      {
+        "id": "OVERALL:583e47d7905a753a",
+        "title": "NOTICE : ROUND 2 ELIGIBLE CANDIDATES LIST FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
+        "link": "https://drive.google.com/file/d/12dqvRLEyXSZ2BNdcgmCtd5hIyTr_Nm6e/view?usp=sharing",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-03T04:15:30.693Z"
+      },
+      {
+        "id": "OVERALL:c1e5830a337a686d",
+        "title": "REVISED VACANCIES IN PG MEDICAL COURSES AFTER ROUND 1",
+        "link": "https://drive.google.com/file/d/1gCg5XnWawAR22nX6Go8zrvzZtTYgHSOJ/view?usp=sharing",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-03T04:15:30.693Z"
+      },
+      {
+        "id": "PG MEDICAL:b9e71b52d70788db",
+        "title": "ROUND 2 ELIGIBLE CANDIDATES LIST FOR NEET-PG MEDICAL (M.D./M.S.) ADMISSIONS (2026 - 2027)",
+        "link": "https://centacpuducherry.in/htmlpages/2026/PgMedical_2026/Round_2_eligible_list.html",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 416,
+        "detectedAt": "2026-12-03T04:15:30.693Z"
+      },
+      {
+        "id": "PG MEDICAL:583e47d7905a753a",
+        "title": "NOTICE : ROUND 2 ELIGIBLE CANDIDATES LIST FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
+        "link": "https://drive.google.com/file/d/12dqvRLEyXSZ2BNdcgmCtd5hIyTr_Nm6e/view?usp=sharing",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 417,
+        "detectedAt": "2026-12-03T04:15:30.693Z"
+      },
+      {
+        "id": "PG MEDICAL:c1e5830a337a686d",
+        "title": "REVISED VACANCIES IN PG MEDICAL COURSES AFTER ROUND 1",
+        "link": "https://drive.google.com/file/d/1gCg5XnWawAR22nX6Go8zrvzZtTYgHSOJ/view?usp=sharing",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 418,
+        "detectedAt": "2026-12-03T04:15:30.693Z"
+      },
       {
         "id": "OVERALL:440bbb89acafd899",
         "title": "NOTICE : EXTENSION OF LAST DATE FOR PAYMENT OF TUITION FEE FOR CANDIDATES ALLOTTED IN ROUND 1 SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
@@ -3796,66 +3856,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 0,
-        "detectedAt": "2026-11-26T15:44:05.494Z"
-      },
-      {
-        "id": "OVERALL:2a3f6d66b9b25e0d",
-        "title": "NOTICE : SPECIAL STRAY-2 ROUND PROVISIONAL ALLOTMENT LIST FOR B.D.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
-        "link": "https://drive.google.com/file/d/1Sa7Z1ZjGijGZO8rti_p-TWjy7UPtEnJZ/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-27T00:31:18.334Z"
-      },
-      {
-        "id": "OVERALL:da85a93e5726a93f",
-        "title": "NOTICE : SPECIAL STRAY-2 ROUND DRAFT ALLOTMENT LIST FOR B.D.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
-        "link": "https://drive.google.com/file/d/1usMakuFn0hHsEosZhGK_Eukm76yCXwmf/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-26T15:44:05.494Z"
-      },
-      {
-        "id": "OVERALL:cd3ec4c467410833",
-        "title": "SPECIAL STRAY TWO PROVISIONAL ALLOTMENT LIST FOR UG NEET - BAMS AYURVEDA - (2026-27)",
-        "link": "https://drive.google.com/file/d/1wJFdcIWMbnIyIh-QTx6p1iMOVVE4jpyJ/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-27T00:31:18.334Z"
-      },
-      {
-        "id": "OVERALL:7fd40598f9f6a935",
-        "title": "SPECIAL STRAY TWO DRAFT ALLOTMENT LIST FOR UG NEET - BAMS AYURVEDA - (2026-27)",
-        "link": "https://drive.google.com/file/d/1Npb-sLiJ3RAnRzoqSVCldeIQ8dqIAyRC/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-26T15:44:05.494Z"
-      },
-      {
-        "id": "OVERALL:912f1c0f28e96d9e",
-        "title": "NOTICE : SPECIAL STRAY-2 ROUND PROVISIONAL ALLOTMENT LIST FOR B.A.M.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
-        "link": "https://drive.google.com/file/d/1wnV_8c9HXj-Q51sQVHxgL-uNRtLQpocj/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 3,
-        "detectedAt": "2026-11-27T00:31:18.334Z"
-      },
-      {
-        "id": "OVERALL:ad9413c9d99a535f",
-        "title": "SPECIAL STRAY-2 ROUND - REVISED LIST OF CANDIDATES ELIGIBLE FOR B.A.M.S. UNDER MANAGEMENT QUOTA",
-        "link": "https://drive.google.com/file/d/1gtA_FUCMVSNpHBm-ipNHuiPkMtoM7uGs/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 3,
         "detectedAt": "2026-11-26T15:44:05.494Z"
       },
       {
@@ -4719,7 +4719,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-02T04:10:23.962Z",
+    "lastUpdatedDate": "2026-12-03T04:11:43.480Z",
     "pinned": false,
     "notices": [
       {
@@ -4951,9 +4951,19 @@
     "category": "state",
     "officialLink": "https://ojee.nic.in/notices/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-30T16:06:10.877Z",
+    "lastUpdatedDate": "2026-12-03T04:15:20.834Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OJEE:3b9c5060f933eb6f",
+        "title": "ADMITTED CANDIDATES LIST OF PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] TILL 2ND ROUND FOR THE A.Y. 2026-27",
+        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/202612021647034143.pdf",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "OJEE",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-03T04:15:20.834Z"
+      },
       {
         "id": "OJEE:4abeeb7fca3f22e9",
         "title": "REVISED REPORTING SCHEDULE AND INSTRUCTIONS FOR PROVISIONAL ADMISSION TO (2 nd ROUND) PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] FOR THE SESSION 2026-27",
@@ -5143,16 +5153,6 @@
         "source": "OJEE",
         "batchIndex": 2,
         "detectedAt": "2026-11-11T17:51:44.995Z"
-      },
-      {
-        "id": "OJEE:0c9aabee78e2b48e",
-        "title": "CORRIGENDUM NOTICE",
-        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/202611101465230260.pdf",
-        "date": "10/11/2026",
-        "sortTs": null,
-        "source": "OJEE",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-10T17:20:40.513Z"
       },
       {
         "id": "DME Odisha:f7f24a0fac01aab8",
@@ -7547,9 +7547,19 @@
     "category": "state",
     "officialLink": "https://manipurmc.mn.gov.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-30T16:03:26.948Z",
+    "lastUpdatedDate": "2026-12-03T04:12:42.671Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "e8571a2404f022a8",
+        "title": "Round 2 State Level Medical PG Counselling Allotment list",
+        "link": "https://manipurmc.mn.gov.in/media/1796218217_Round%202%20PG%20Allotment%20list.pdf",
+        "date": "02/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 4,
+        "detectedAt": "2026-12-03T04:12:42.671Z"
+      },
       {
         "id": "ead1ee653297de0b",
         "title": "Merit list for Round 2 State level Medical PG counselling 2026-27",
@@ -7739,16 +7749,6 @@
         "source": "Direct from Website",
         "batchIndex": 2,
         "detectedAt": "2026-10-24T13:33:11.864Z"
-      },
-      {
-        "id": "358d0280fe609515",
-        "title": "Management_merit_list (stray round)",
-        "link": "https://manipurmc.mn.gov.in/media/1792848997_Management_merit_list%20(stray).pdf",
-        "date": "24/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 3,
-        "detectedAt": "2026-10-24T16:56:20.242Z"
       }
     ]
   },
