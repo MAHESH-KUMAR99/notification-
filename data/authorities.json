@@ -2188,9 +2188,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-04T05:29:41.596Z",
+    "lastUpdatedDate": "2026-12-04T14:04:47.745Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "aa604b090ac94518",
+        "title": "04-12-2026: PG (Medical) CQ 2026-27 - Phase-III (MoP Up)&Final Web Options Notification for In-service PG (Medical) MQ 2026-27 - Notification for Online Submission of S2 & S3 documents for upgradation with a late fee for Phase-III",
+        "link": "https://drntr.uhsap.in/index/notification/20261204144614330.pdf",
+        "date": "04/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-04T14:04:47.745Z"
+      },
       {
         "id": "f8f7035208a17dc4",
         "title": "03-12-2026: PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service) PG (Medical) MQ 2026-27 - List of Not Reported candidates after Phase-II Counselling PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)",
@@ -2380,16 +2390,6 @@
         "source": "Direct from Website",
         "batchIndex": 7,
         "detectedAt": "2026-11-26T15:38:59.761Z"
-      },
-      {
-        "id": "a299c69e6aa22df8",
-        "title": "21-11-2026: PG (Medical) MQ 2026-27 - Notification for S2&S3 seats Upgradation PG (Medical) CQ 2026-27 - Phase-II Web Options Notification for both In-service&Non-service PG (Medical) CQ 2026-27 - AU Non-service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats PG (Medical) CQ 2026-27 - AU Service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats PG (Medical) CQ 2026-27 - SVU Non-service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats PG (Medical) CQ 2026-27 - Minority Non-service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats",
-        "link": "https://drntr.uhsap.in/index/notification/20261121222154328.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 8,
-        "detectedAt": "2026-12-02T04:09:14.683Z"
       }
     ]
   },
@@ -3655,9 +3655,69 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-04T05:34:39.485Z",
+    "lastUpdatedDate": "2026-12-04T14:09:52.710Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:90c915c3255f8552",
+        "title": "ROUND 2 DRAFT ALLOTMENT LIST OF PG MEDICAL COURSES - (2026 - 2027)",
+        "link": "https://drive.google.com/file/d/1ccnruTkINV5I3VRyRplqzdhHhoYGxCd0/view?usp=sharing",
+        "date": "04/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-04T14:09:52.710Z"
+      },
+      {
+        "id": "OVERALL:c80ce6ef153364a6",
+        "title": "NOTICE : ROUND 2 DRAFT ALLOTMENT LIST FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
+        "link": "https://drive.google.com/file/d/1nGqJvVm4W7CH8BiYeLsueXysvpo5XudP/view?usp=sharing",
+        "date": "04/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-04T14:09:52.710Z"
+      },
+      {
+        "id": "OVERALL:f7f9424b930bbfe9",
+        "title": "PG MEDICAL ADMITTED LIST - ROUND 1 - (2026 - 2027) - SRI VENKATESWARA MEDICAL COLLEGE HOSPITAL & RESEARCH CENTRE",
+        "link": "https://drive.google.com/file/d/11Lul9EqBDBg3aoGEOzFCAEoB7szKNNSS/view?usp=sharing",
+        "date": "04/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-04T14:09:52.710Z"
+      },
+      {
+        "id": "PG MEDICAL:90c915c3255f8552",
+        "title": "ROUND 2 DRAFT ALLOTMENT LIST OF PG MEDICAL COURSES - (2026 - 2027)",
+        "link": "https://drive.google.com/file/d/1ccnruTkINV5I3VRyRplqzdhHhoYGxCd0/view?usp=sharing",
+        "date": "04/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 421,
+        "detectedAt": "2026-12-04T14:09:52.710Z"
+      },
+      {
+        "id": "PG MEDICAL:c80ce6ef153364a6",
+        "title": "NOTICE : ROUND 2 DRAFT ALLOTMENT LIST FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
+        "link": "https://drive.google.com/file/d/1nGqJvVm4W7CH8BiYeLsueXysvpo5XudP/view?usp=sharing",
+        "date": "04/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 422,
+        "detectedAt": "2026-12-04T14:09:52.710Z"
+      },
+      {
+        "id": "PG MEDICAL:f7f9424b930bbfe9",
+        "title": "PG MEDICAL ADMITTED LIST - ROUND 1 - (2026 - 2027) - SRI VENKATESWARA MEDICAL COLLEGE HOSPITAL & RESEARCH CENTRE",
+        "link": "https://drive.google.com/file/d/11Lul9EqBDBg3aoGEOzFCAEoB7szKNNSS/view?usp=sharing",
+        "date": "04/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 423,
+        "detectedAt": "2026-12-04T14:09:52.710Z"
+      },
       {
         "id": "OVERALL:1cea740b4e6c46b0",
         "title": "NOTICE : REPORTING FOR ADMISSION OF CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
@@ -3797,66 +3857,6 @@
         "source": "Direct from Website",
         "batchIndex": 413,
         "detectedAt": "2026-12-02T04:14:37.848Z"
-      },
-      {
-        "id": "PG MEDICAL:bd0efd9b52ef646a",
-        "title": "LIST OF VACANCIES IN PG MEDICAL COURSES AFTER ROUND 1 INCLUDING ADDITIONAL SEATS",
-        "link": "https://drive.google.com/file/d/1Gl1VzgZrPFXkBz_uPgdUskSJD5aZd08f/view?usp=drivesdk",
-        "date": "01/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 414,
-        "detectedAt": "2026-12-02T04:14:37.848Z"
-      },
-      {
-        "id": "PG MEDICAL:19fd4c28d3c5da05",
-        "title": "PG MEDICAL - GOVERNMENT QUOTA - OBC - ADDITIONAL CANDIDATES LIST",
-        "link": "https://drive.google.com/file/d/1kk7G7JRdeMgniZb3ioVsWcadUWF6AjYR/view?usp=sharing",
-        "date": "01/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 415,
-        "detectedAt": "2026-12-02T04:14:37.848Z"
-      },
-      {
-        "id": "OVERALL:de8948a15e2d98a7",
-        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 2 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1P86dkIZG8-gjsfSPBLTNvN9WdlhFfKdI/view?usp=drivesdk",
-        "date": "30/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-12-01T06:48:07.039Z"
-      },
-      {
-        "id": "PG MEDICAL:de8948a15e2d98a7",
-        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 2 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1P86dkIZG8-gjsfSPBLTNvN9WdlhFfKdI/view?usp=drivesdk",
-        "date": "30/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 410,
-        "detectedAt": "2026-12-01T06:48:07.039Z"
-      },
-      {
-        "id": "OVERALL:40eca0a31228f37e",
-        "title": "NOTICE : ROUND 2 REGISTRATION AND SUBMISSION OF COURSE PREFERENCES & RESIGNATION OF ROUND 1 ADMITTED SEAT FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1Q1BQ-iis3IHGpBTz_SYpYCSvokwf9lRl/view?usp=drivesdk",
-        "date": "28/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-28T18:12:41.529Z"
-      },
-      {
-        "id": "OVERALL:63a35ff18437e62d",
-        "title": "PG MEDICAL ADDITIONAL SEAT MATRIX FOR THE ACADEMIC YEAR 2026-2027",
-        "link": "https://drive.google.com/file/d/19M2dpUvoy_jaJZ5KxZSKKf7bL-8QL_0J/view?usp=sharing",
-        "date": "28/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-28T18:12:41.529Z"
       },
       {
         "id": "OVERALL:66226d4831aac2eb",
@@ -7127,7 +7127,7 @@
     "category": "state",
     "officialLink": "https://cee.kerala.gov.in/keam2026/notification",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-27T18:55:43.109Z",
+    "lastUpdatedDate": "2026-12-04T14:09:52.098Z",
     "pinned": false,
     "notices": [
       {
@@ -7169,6 +7169,16 @@
         "source": "Direct from Website",
         "batchIndex": 2,
         "detectedAt": "2026-11-26T15:44:04.867Z"
+      },
+      {
+        "id": "7c7b91039418bab3",
+        "title": "ADMISSION TO BDS - Round 6 - Stray Vacancy (Additional) Allotment List – Published",
+        "link": "https://cee.kerala.gov.in/keam2026/noti_view/448/Upload1",
+        "date": "26/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 3,
+        "detectedAt": "2026-12-04T14:09:52.098Z"
       },
       {
         "id": "bbaf7c6a23c2e5ad",
@@ -7319,16 +7329,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-11-04T17:56:58.770Z"
-      },
-      {
-        "id": "af852f3751c0ca24",
-        "title": "KEAM 2026 MBBS/BDS - Tentative Vacancy Position",
-        "link": "https://cee.kerala.gov.in/keam2026/noti_view/386/Upload1",
-        "date": "03/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-03T16:34:57.883Z"
       }
     ]
   },
@@ -7547,9 +7547,19 @@
     "category": "state",
     "officialLink": "https://manipurmc.mn.gov.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-03T04:12:42.671Z",
+    "lastUpdatedDate": "2026-12-04T14:07:04.857Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "1def3090a8d48496",
+        "title": "PG COUNSELLING Session 2026-27 *** IMPORTANT NOTICE – State-Level Medical PG COUNSELLING Round 2 All Round 2 allotted candidates and Round 1 Float candidates who were not upgraded must exercise their choice (Freeze / Float / Reject or Freeze / Surrender, as applicable) by 5 December 2026, 5:00 PM.. Admission without exercising the required choice is not permitted, and the allotment may be cancelled/reverted.",
+        "link": null,
+        "date": "05/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-04T14:07:04.857Z"
+      },
       {
         "id": "e8571a2404f022a8",
         "title": "Round 2 State Level Medical PG Counselling Allotment list",
@@ -7738,16 +7748,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 1,
-        "detectedAt": "2026-10-24T13:33:11.864Z"
-      },
-      {
-        "id": "2a92fe9dcb44a843",
-        "title": "Notification of candidates allotted in Stray Vacancy Round of Manipur Medical e-Counselling 2026-27",
-        "link": "https://manipurmc.mn.gov.in/media/1792847824_Notification%20of%20candidates%20allotted%20in%20Stray%20Vacancy%20Round%20of%20Manipur%20Medical%20e-Counselling%202026-27.pdf",
-        "date": "24/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
         "detectedAt": "2026-10-24T13:33:11.864Z"
       }
     ]
