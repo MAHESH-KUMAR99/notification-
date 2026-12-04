@@ -2188,9 +2188,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-02T04:09:14.683Z",
+    "lastUpdatedDate": "2026-12-04T05:29:41.596Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "f8f7035208a17dc4",
+        "title": "03-12-2026: PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service) PG (Medical) MQ 2026-27 - List of Not Reported candidates after Phase-II Counselling PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)",
+        "link": "https://drntr.uhsap.in/index/notification/20261203124326903.pdf",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-04T05:29:41.596Z"
+      },
       {
         "id": "821c044c248a38e0",
         "title": "01-12-2026: Allied and Healthcare Courses 2026-27 - Notice for Re-uploading Pending Documents BDS-MQ- Notice regarding Refund of Security Deposit 1 lakh BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit BDS- MQ 2026-27 Annexure-I List of Eligible candidates for refund of Security Deposit",
@@ -2380,16 +2390,6 @@
         "source": "Direct from Website",
         "batchIndex": 8,
         "detectedAt": "2026-12-02T04:09:14.683Z"
-      },
-      {
-        "id": "f3fe64f362b49499",
-        "title": "18-11-2026: B.Sc.(Nursing) 4 YDC 2026-27 - CQ Final Mop-up round - College-wise Allotments B.Sc.(Nursing) 4 YDC 2026-27 - CQ Final Mop-up round Counselling - College-wise allotments",
-        "link": "https://drntr.uhsap.in/index/notification/20261121123526977.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 8,
-        "detectedAt": "2026-11-27T18:50:36.028Z"
       }
     ]
   },
@@ -3309,9 +3309,29 @@
     "category": "state",
     "officialLink": "https://jceceb.jharkhand.gov.in/Links/counselling.aspx",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-19T10:40:18.553Z",
+    "lastUpdatedDate": "2026-12-04T05:29:33.922Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "a993c2976ee8ea5f",
+        "title": "Advt. No. 131 dated-03.12.2026 Notice regarding 2nd Round of Online Counselling for NEET (PG)-2026 All India & NRI Quota Seats of Laxmi Chandravansi Medical College & Hospital, Bishrampur, Palamu and Netaji Subhas Medical College and Hospital, Adityapur, Seraikela-Kharsawan on the basis of NEET PG - 2026 Result",
+        "link": "https://jceceb.jharkhand.gov.in/con_notice/835.pdf",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-04T05:29:33.922Z"
+      },
+      {
+        "id": "47e306ff3ed8f930",
+        "title": "Advt. No. 130 Dated- 03.12.2026 Important Notice regarding 3rd Round of Online counselling of Post Graduate Medical (MD/MS/Diploma & DNB) State Quota seats on the basis of NEET (PG) - 2026 Result",
+        "link": "https://jceceb.jharkhand.gov.in/con_notice/834.pdf",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-04T05:29:33.922Z"
+      },
       {
         "id": "7d5a0856bce8de08",
         "title": "Advt. No. 128 dated-19.11.2026 Notice regarding Stray Vacancy Round of Online Counselling for MDS All India Quota Seats of Vananchal Dental College & Hospital, Garhwa; Hazaribagh College of Dental Sciences and Hospital & Awadh Dental College & Hospital, Jamshedpur on the basis of NEET MDS-2026 Result",
@@ -3501,26 +3521,6 @@
         "source": "Direct from Website",
         "batchIndex": 2,
         "detectedAt": "2026-10-27T16:16:43.067Z"
-      },
-      {
-        "id": "2acd2eb635764116",
-        "title": "Provisional State Merit List of NEET (PG) -2026 on the basis of NEET (PG) - 2026 Result for 1st Round of Online Counselling for Admission to State Quota PG Medical (Degree/Diploma/DNB) Seats in Academic Year-2026-27 Date: 27.10.2026",
-        "link": "https://jceceb.jharkhand.gov.in/con_notice/815.pdf",
-        "date": "27/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 3,
-        "detectedAt": "2026-10-27T16:16:43.067Z"
-      },
-      {
-        "id": "09cd12277ebddd74",
-        "title": "Provisional Not Eligible List of NEET (PG) - 2026 on the basis of NEET (PG) - 2026 Result for 1st Round of Online Counselling for Admission to State Quota PG Medical (Degree/Diploma/DNB) Seats in Academic Year-2026-27 Date: 27.10.2026",
-        "link": "https://jceceb.jharkhand.gov.in/con_notice/814.pdf",
-        "date": "27/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 4,
-        "detectedAt": "2026-10-27T16:16:43.067Z"
       }
     ]
   },
@@ -3655,9 +3655,49 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-03T04:15:30.693Z",
+    "lastUpdatedDate": "2026-12-04T05:34:39.485Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:1cea740b4e6c46b0",
+        "title": "NOTICE : REPORTING FOR ADMISSION OF CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1WJF0axaqGEZAynlROplYG7LDa7TxRM9_/view?usp=sharing",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-04T05:34:39.485Z"
+      },
+      {
+        "id": "OVERALL:4012010ef8eaf1d6",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR PAYMENT OF TUITION FEE FOR CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1l3m31jJ-QEXLrx6N5rmBdSH8g1kD5_En/view?usp=sharing",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-04T05:34:39.485Z"
+      },
+      {
+        "id": "PG MEDICAL:1cea740b4e6c46b0",
+        "title": "NOTICE : REPORTING FOR ADMISSION OF CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1WJF0axaqGEZAynlROplYG7LDa7TxRM9_/view?usp=sharing",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 418,
+        "detectedAt": "2026-12-04T05:34:39.485Z"
+      },
+      {
+        "id": "PG MEDICAL:4012010ef8eaf1d6",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR PAYMENT OF TUITION FEE FOR CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1l3m31jJ-QEXLrx6N5rmBdSH8g1kD5_En/view?usp=sharing",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 419,
+        "detectedAt": "2026-12-04T05:34:39.485Z"
+      },
       {
         "id": "OVERALL:b9e71b52d70788db",
         "title": "ROUND 2 ELIGIBLE CANDIDATES LIST FOR NEET-PG MEDICAL (M.D./M.S.) ADMISSIONS (2026 - 2027)",
@@ -3817,46 +3857,6 @@
         "source": "Direct from Website",
         "batchIndex": 1,
         "detectedAt": "2026-11-28T18:12:41.529Z"
-      },
-      {
-        "id": "PG MEDICAL:40eca0a31228f37e",
-        "title": "NOTICE : ROUND 2 REGISTRATION AND SUBMISSION OF COURSE PREFERENCES & RESIGNATION OF ROUND 1 ADMITTED SEAT FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1Q1BQ-iis3IHGpBTz_SYpYCSvokwf9lRl/view?usp=drivesdk",
-        "date": "28/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 409,
-        "detectedAt": "2026-11-28T18:12:41.529Z"
-      },
-      {
-        "id": "PG MEDICAL:63a35ff18437e62d",
-        "title": "PG MEDICAL ADDITIONAL SEAT MATRIX FOR THE ACADEMIC YEAR 2026-2027",
-        "link": "https://drive.google.com/file/d/19M2dpUvoy_jaJZ5KxZSKKf7bL-8QL_0J/view?usp=sharing",
-        "date": "28/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 410,
-        "detectedAt": "2026-11-28T18:12:41.529Z"
-      },
-      {
-        "id": "OVERALL:485433a39cb2dd41",
-        "title": "SPECIAL STRAY TWO PROVISIONAL ALLOTMENT LIST FOR UG NEET - DENTAL - (2026-27)",
-        "link": "https://drive.google.com/file/d/1lanfYf8HF0m3hi3zAvjP0Q0JJUkK_V5J/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-27T00:31:18.334Z"
-      },
-      {
-        "id": "OVERALL:bcfb863e7c3f492a",
-        "title": "SPECIAL STRAY TWO DRAFT ALLOTMENT LIST FOR UG NEET - DENTAL - (2026-27)",
-        "link": "https://drive.google.com/file/d/1HsMTRMdX0kZ_IJf-65RsyPFtfk7UbI5N/view?usp=sharing",
-        "date": "26/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-26T15:44:05.494Z"
       },
       {
         "id": "OVERALL:66226d4831aac2eb",
@@ -4951,9 +4951,19 @@
     "category": "state",
     "officialLink": "https://ojee.nic.in/notices/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-03T04:15:20.834Z",
+    "lastUpdatedDate": "2026-12-04T05:34:30.208Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OJEE:3fb6d3421e8ac807",
+        "title": "NOTICE FOR WITHDRAWAL/EXIT FROM SEAT ALLOCATION PROCESS BEFORE 3 rd ROUND ALLOTMENT UNDER PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] PROGRAMMES",
+        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261203557933043.pdf",
+        "date": "03/12/2026",
+        "sortTs": null,
+        "source": "OJEE",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-04T05:34:30.208Z"
+      },
       {
         "id": "OJEE:3b9c5060f933eb6f",
         "title": "ADMITTED CANDIDATES LIST OF PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] TILL 2ND ROUND FOR THE A.Y. 2026-27",
@@ -5143,16 +5153,6 @@
         "source": "OJEE",
         "batchIndex": 1,
         "detectedAt": "2026-11-11T09:50:52.932Z"
-      },
-      {
-        "id": "OJEE:dbd15c70dc38f3e4",
-        "title": "NOTICE FOR CANDIDATES WISHES TO TAKE PART IN COUNSELLING & ADMISSION TO POSTGRADUATION COURSE [MD (Hom.)] and POSTGRADUATION COURSE [MD/MS(Ayurvedic)]",
-        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/20261111451655678.pdf",
-        "date": "11/11/2026",
-        "sortTs": null,
-        "source": "OJEE",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-11T17:51:44.995Z"
       },
       {
         "id": "DME Odisha:f7f24a0fac01aab8",
