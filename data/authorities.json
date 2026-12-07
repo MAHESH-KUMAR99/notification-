@@ -4719,7 +4719,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-03T04:11:43.480Z",
+    "lastUpdatedDate": "2026-12-07T11:24:24.556Z",
     "pinned": false,
     "notices": [
       {
@@ -4951,9 +4951,19 @@
     "category": "state",
     "officialLink": "https://ojee.nic.in/notices/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-05T13:10:49.691Z",
+    "lastUpdatedDate": "2026-12-07T11:29:02.614Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OJEE:35464f4f4aa694d9",
+        "title": "NOTICE FOR MD/MS AYURVEDA",
+        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261207644187630.pdf",
+        "date": "07/12/2026",
+        "sortTs": null,
+        "source": "OJEE",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-07T11:29:02.614Z"
+      },
       {
         "id": "OJEE:7fca2586890882fb",
         "title": "NOTICE FOR EXTENSION OF WITHDRAWAL/EXIT PERIOD FROM SEAT ALLOCATION PROCESS BEFORE 3rd ROUND ALLOTMENT UNDER PG [MD (HOM.)] & PG [MD/MS (AYURVEDIC)] PROGRAMMES",
@@ -5143,16 +5153,6 @@
         "source": "OJEE",
         "batchIndex": 0,
         "detectedAt": "2026-11-11T09:50:52.932Z"
-      },
-      {
-        "id": "OJEE:d144c0a7d375cc16",
-        "title": "LIST OF REPORTED CANDIDATES TILL 3rd ROUND OF BAMS/BHMS PROGRAMME",
-        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/20261111324758057.pdf",
-        "date": "11/11/2026",
-        "sortTs": null,
-        "source": "OJEE",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-11T17:51:44.995Z"
       },
       {
         "id": "DME Odisha:f7f24a0fac01aab8",
@@ -7547,9 +7547,29 @@
     "category": "state",
     "officialLink": "https://manipurmc.mn.gov.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-04T14:07:04.857Z",
+    "lastUpdatedDate": "2026-12-07T11:25:54.580Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "d794ba044e72bb42",
+        "title": "PG COUNSELLING Session 2026-27 *** IMPORTANT NOTICE – State-Level Medical PG COUNSELLING Round 2 (Resignation / Surrender Window Reopened) One-time window for Resignation/Surrender for candidates holding seats under the State-Level Medical PG Counselling 2026-27 will reopen from 07-12-2026 to 09-12-2026, 04:00 PM. Candidates currently holding a seat (Float and provisionally allotted, or Freeze candidates) shall exercise the respective options as follows: Freeze Candidates: To physically visit the allotted institute for resignation with forfeiture of security deposit within the stipulated time of resignation. Float Candidates: To submit resignation/surrender online on the State-Level Medical PG Counselling portal with forfeiture of security deposit within the stipulated time of resignation.",
+        "link": null,
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-07T11:25:54.580Z"
+      },
+      {
+        "id": "0ce07d91ee367317",
+        "title": "Notification for Round-2 State-Level Medical PG Counselling 2026 Resignation/Surrender window.",
+        "link": "https://manipurmc.mn.gov.in/media/1796638779_Surrender%20window%20open_0001.pdf",
+        "date": "07/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 6,
+        "detectedAt": "2026-12-07T11:25:54.580Z"
+      },
       {
         "id": "1def3090a8d48496",
         "title": "PG COUNSELLING Session 2026-27 *** IMPORTANT NOTICE – State-Level Medical PG COUNSELLING Round 2 All Round 2 allotted candidates and Round 1 Float candidates who were not upgraded must exercise their choice (Freeze / Float / Reject or Freeze / Surrender, as applicable) by 5 December 2026, 5:00 PM.. Admission without exercising the required choice is not permitted, and the allotment may be cancelled/reverted.",
@@ -7729,26 +7749,6 @@
         "source": "Direct from Website",
         "batchIndex": 10,
         "detectedAt": "2026-11-03T16:32:06.974Z"
-      },
-      {
-        "id": "00003d11bc8adc3b",
-        "title": "Allotment candidates_Management quota (Stray Round)",
-        "link": "https://manipurmc.mn.gov.in/media/1792848065_Allotment%20candidates_Management%20quota%20.pdf",
-        "date": "24/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-24T13:33:11.864Z"
-      },
-      {
-        "id": "648a5e31133881c1",
-        "title": "Allotted candidates _Govt. Quota(Stray Round)",
-        "link": "https://manipurmc.mn.gov.in/media/1792847903_Allotted%20candidates%20_Govt.%20Quota.pdf",
-        "date": "24/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-10-24T13:33:11.864Z"
       }
     ]
   },
