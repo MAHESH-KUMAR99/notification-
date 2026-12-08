@@ -2188,9 +2188,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-05T13:05:59.745Z",
+    "lastUpdatedDate": "2026-12-08T23:19:54.673Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "8e7da9d1c01b6de2",
+        "title": "08-12-2026: MPT Phase-I Web Options Notification 2026-27 MD(Ayurveda) Phase-II College Wise Allotments 2026-27 MPT 2026-27 Final Merit list MPT 2026-27 List of Re-Upload Candidates MPT 2026-27 List of Not Eligible Candidates MPT 2026-27 List of Fee paid but application not submitted MPT Admissions Seat Matrix and Net Group 2026-27",
+        "link": "https://drntr.uhsap.in/index/notification/20261208192223430.pdf",
+        "date": "08/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-08T23:19:54.673Z"
+      },
       {
         "id": "d0cb31c88fdbf7fe",
         "title": "05-12-2026: Allied and Healthcare Courses 2026-27 - CQ - Phase-II Web Options Notification Allied and Healthcare Courses (BMLS) 2026-27 - SVU Area - Newly added College Seat Matrix Allied and Healthcare Courses 2026-27 - CQ - List of Not Reported Candidates after Phase-I Counselling Allied and Healthcare Courses 2026-27 - Updated Final Merit Position of Applied Candidates - Vide this office notice dt 01.12.2026 MPT Provisional Merit List 2026-27 MPT List of Fee paid but application not submitted 2026-27 MPT List of Re-Upload candidates 2026-27 MPT List of Not Eligible Candidates 2026-27 MD(Ayurveda) Phase-II Web Options Detailed Notification 2026-27 MD(Ayurveda) Corrigendum to Final Merit List 2026-27",
@@ -2332,6 +2342,16 @@
         "detectedAt": "2026-12-05T13:05:59.745Z"
       },
       {
+        "id": "18acb669f0149c46",
+        "title": "24-11-2026: UG AYUSH Courses 2026-27 - CQ - Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ & MQ - Stray Vacancy Round Web Options Notification",
+        "link": "https://drntr.uhsap.in/index/notification/20261124182505900.pdf",
+        "date": "24/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 10,
+        "detectedAt": "2026-12-08T23:19:54.673Z"
+      },
+      {
         "id": "1fb364c806837ea4",
         "title": "23-11-2026: PG (Dental) MQ 2026-27 - Notification for Inviting online application forms for Stray Vacancy Round-1 PG (Dental) CQ 2026-27 - Notification for Inviting online application forms for Stray Vacancy Round-1 MDS MQ 2026-27 - Stray Round College wise Allotments List MDS CQ 2026-27 - Stray Round College wise Allotments List BDS-MQ-2026-27-PROVISIONAL MERIT POSITION OF APPLIED CANDIDATES -AFTER VERIFICATION OF UPLOADED CERTIFICATES VIDE THIS OFFICE NOTIFICATION DT.20-11-2026 BDS-2026-27- List of Vacacies for Special Stray Round-2 UG AYUSH Courses 2026-27 - CQ - Stray Vacancy Round Web Options Notification BDS-CQ -2026-27- Notification for Web options UNDER Spl Stray Round-2",
         "link": "https://drntr.uhsap.in/index/notification/20261123194339710.pdf",
@@ -2369,26 +2389,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 0,
-        "detectedAt": "2026-11-21T14:53:28.765Z"
-      },
-      {
-        "id": "01eddb27fcb3c0eb",
-        "title": "21-11-2026: PG (Medical) Admissions 2026-27 - Notification on Free Exit for Phase-I joined candidates",
-        "link": "https://drntr.uhsap.in/index/notification/20261121111544237.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-21T06:20:26.359Z"
-      },
-      {
-        "id": "7e41eeba40cb2863",
-        "title": "18-11-2026: B.Sc.(Nursing) 4 YDC 2026-27 - CQ Final Mop-up round - College-wise Allotments B.Sc.(Nursing) 4 YDC 2026-27 - CQ Final Mop-up round Counselling - College-wise allotments BNYS Course 2026-27 - CQ - Phase-II College Wise Allotments Allied and Healthcare Courses 2026-27 - Final Merit List of Applied Candidates Allied and Healthcare Courses 2026-27 - CQ - Phase-1 Web Options Notification Allied and Healthcare Courses 2026-27 - List of Candidates whose Documents Verification is Pending Allied and Healthcare Courses 2026-27 - List of Candidates Paid Registration fee but not submitted application Allied and Healthcare Courses 2026-27 - PwBD Eligible & Not-Eligible Candidates List Allied and Healthcare Courses 2026-27 - Not-Eligible Candidates List UG Allied and Healthcare Courses - Seat Matrix - 2026-27 BDS 2026-27 -CQ- Special Stray Round College Wise Allotments BDS - MQ- 2026-27-Notification for Web options under Spl Stray Round BDS-2026-27 -CQ-NOTICE FOR EXTENSION OF WEB OPTIONS UNDER SPECIAL STRAY ROUND",
-        "link": "https://drntr.uhsap.in/index/notification/20261121123526977.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 3,
         "detectedAt": "2026-11-21T14:53:28.765Z"
       }
     ]
@@ -2804,208 +2804,28 @@
     "category": "state",
     "officialLink": "https://bceceboard.bihar.gov.in/UGMACIndex.php",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-05T13:09:30.714Z",
+    "lastUpdatedDate": "2026-12-08T23:23:46.099Z",
     "pinned": false,
     "notices": [
       {
-        "id": "Latest Updates:632649ed6299d047",
-        "title": "Notice for Schedule of Round-3 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/15 Dated 05.12.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_15.pdf",
-        "date": "05/12/2026",
+        "id": "UGMAC:8518f5decd9a1e07",
+        "title": "Notice for filling online application form and choice filling for Special Stray Vacancy Round-2 of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/21 Dated 08.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_21.pdf",
+        "date": "08/12/2026",
         "sortTs": null,
-        "source": "Latest Updates",
+        "source": "UGMAC",
         "batchIndex": 0,
-        "detectedAt": "2026-12-05T13:09:30.714Z"
+        "detectedAt": "2026-12-08T23:23:46.099Z"
       },
       {
-        "id": "Latest Updates:5e40f07d31e49774",
-        "title": "Schedule for Round-3 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[UNANI])-2026/14 Dated 05.12.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_14.pdf",
-        "date": "05/12/2026",
+        "id": "UGMAC:0bdeb6cb57892342",
+        "title": "Details for filling online application form and choice Special filling for Stray Vacancy Round-2 of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/20 Dated 08.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_20.pdf",
+        "date": "08/12/2026",
         "sortTs": null,
-        "source": "Latest Updates",
+        "source": "UGMAC",
         "batchIndex": 1,
-        "detectedAt": "2026-12-05T13:09:30.714Z"
-      },
-      {
-        "id": "Latest Updates:a8cca8eae6b08fd2",
-        "title": "Notice for Schedule of Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/13 Dated 05.12.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_13.pdf",
-        "date": "05/12/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 2,
-        "detectedAt": "2026-12-05T13:09:30.714Z"
-      },
-      {
-        "id": "Latest Updates:18768c5c270e1b8b",
-        "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
-        "date": "05/12/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 3,
-        "detectedAt": "2026-12-05T13:09:30.714Z"
-      },
-      {
-        "id": "Latest Updates:691167aa730149a9",
-        "title": "Notice for Schedule of Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/11 Dated 05.12.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf",
-        "date": "05/12/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 4,
-        "detectedAt": "2026-12-05T13:09:30.714Z"
-      },
-      {
-        "id": "Latest Updates:99fac852a4903396",
-        "title": "Schedule for Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/10 Dated 05.12.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_10.pdf",
-        "date": "05/12/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 5,
-        "detectedAt": "2026-12-05T13:09:30.714Z"
-      },
-      {
-        "id": "Latest Updates:3e506933e3dd0eec",
-        "title": "Revised Document Verification Schedule for PGMAC-2026 Round-2 (Adv. No. BCECEB(PGMAC)-2026/06 Dated 30.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_06.pdf",
-        "date": "30/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-30T16:04:49.440Z"
-      },
-      {
-        "id": "Latest Updates:47d71c74a0b5c1c1",
-        "title": "Notice for Document Verificatioin for the post of Senior Resident /Tutor Under Health Department (Adv. No. BCECEB(Health(SR)(III))-2026/04 Dated 28.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_3SR26_04.pdf",
-        "date": "28/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-28T10:03:13.745Z"
-      },
-      {
-        "id": "Latest Updates:b35bb620946111be",
-        "title": "Details of Document Verificatioin for the post of Senior Resident /Tutor Under Health Department (Adv. No. BCECEB(Health(SR)(III))-2026/03 Dated 28.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_3SR26_03.pdf",
-        "date": "28/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-28T10:03:13.745Z"
-      },
-      {
-        "id": "Latest Updates:407a51c2a6721cda",
-        "title": "Important Notice for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-2(Adv. No. BCECEB[UGMAC(Ayush)]-2026/12 Dated 24.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_12.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:703947cb1dda127e",
-        "title": "Details for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-2(Adv. No. BCECEB[UGMAC(Ayush)]-2026/11 Dated 24.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_11.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:e5a458c748b48801",
-        "title": "Schedule for Round-2 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/09 Dated 24.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_09.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:4d2f90b6741d0406",
-        "title": "Schedule for Round-2 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/08 Dated 24.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_08.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 3,
-        "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:5fc55a142f5790d9",
-        "title": "Provisional Merit List of Eligible and Not Eligible Candidates for the Post of DENTISTRY after Document Verification of Senior Resident / Tutor Under Health Department (Adv. No. BCECEB(Health(SR))-2026(II)/07 Dated 23.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_2SR26_07.pdf",
-        "date": "23/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-23T12:18:33.041Z"
-      },
-      {
-        "id": "Latest Updates:cda34fc9f0ebc027",
-        "title": "Revised Schedule for Registration-cum-Choice Filling for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (AYURVEDA) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/07 Dated 21.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_07.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-21T14:57:42.800Z"
-      },
-      {
-        "id": "Latest Updates:fe96096102443dd5",
-        "title": "Important Notice Sechedule for PGMAC-2026 Round-2 Counselling (Adv. No. BCECEB(PGMAC)-2026/05 Dated 21.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_05.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-21T14:57:42.800Z"
-      },
-      {
-        "id": "Latest Updates:5b53fc2beb674fec",
-        "title": "Important Notice Regarding Round-2 Counselling of PGMAC-2026 (Adv. No. BCECEB(PGMAC)-2026/04 Dated 18.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_04.pdf",
-        "date": "18/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-18T20:54:08.573Z"
-      },
-      {
-        "id": "Latest Updates:e74f795011375689",
-        "title": "Important Notice for of Registration-cum-Choice Filling for Stray Vacancy Round of Post Gradudate Dental Courses (PGDAC)-2026 (Adv. No. BCECEB(PGDAC)-2026/10 Dated 17.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGDAC26_10.pdf",
-        "date": "17/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-17T12:58:47.734Z"
-      },
-      {
-        "id": "Latest Updates:d96e00a24529380a",
-        "title": "Details of Registration-cum-Choice Filling for Stray Vacancy Round of Post Graduate Dental Courses (PGDAC)-2026 (Adv. No. BCECEB(PGDAC)-2026/09 Dated 17.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGDAC26_09.pdf",
-        "date": "17/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-17T12:58:47.734Z"
-      },
-      {
-        "id": "Latest Updates:cddfc6b81c84efa1",
-        "title": "Important Notice for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-1(Adv. No. BCECEB[UGMAC(Ayush)]-2026/10 Dated 12.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_10.pdf",
-        "date": "12/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-12T16:44:44.826Z"
+        "detectedAt": "2026-12-08T23:23:46.099Z"
       },
       {
         "id": "UGMAC:6351800e5158002a",
@@ -3188,24 +3008,204 @@
         "detectedAt": "2026-09-08T13:29:26.044Z"
       },
       {
-        "id": "UGMAC:5aaf2acb2c37d0cb",
-        "title": "Notice for Extension in Date for First Round Document Verification of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/04 Dated 31.08.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_04.pdf",
-        "date": "31/08/2026",
+        "id": "Latest Updates:8518f5decd9a1e07",
+        "title": "Notice for filling online application form and choice filling for Special Stray Vacancy Round-2 of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/21 Dated 08.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_21.pdf",
+        "date": "08/12/2026",
         "sortTs": null,
-        "source": "UGMAC",
+        "source": "Latest Updates",
         "batchIndex": 0,
-        "detectedAt": "2026-08-31T08:26:32.750Z"
+        "detectedAt": "2026-12-08T23:23:45.802Z"
       },
       {
-        "id": "UGMAC:d777a670358ff99f",
-        "title": "Notice for First Round Document Verification of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/03 Dated 25.08.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_03.pdf",
-        "date": "25/08/2026",
+        "id": "Latest Updates:0bdeb6cb57892342",
+        "title": "Details for filling online application form and choice Special filling for Stray Vacancy Round-2 of UGMAC-2026 (Adv. No. BCECEB(UGMAC)-2026/20 Dated 08.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGMAC26_20.pdf",
+        "date": "08/12/2026",
         "sortTs": null,
-        "source": "UGMAC",
+        "source": "Latest Updates",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-08T23:23:45.802Z"
+      },
+      {
+        "id": "Latest Updates:632649ed6299d047",
+        "title": "Notice for Schedule of Round-3 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/15 Dated 05.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_15.pdf",
+        "date": "05/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
         "batchIndex": 0,
-        "detectedAt": "2026-08-25T12:59:27.963Z"
+        "detectedAt": "2026-12-05T13:09:30.714Z"
+      },
+      {
+        "id": "Latest Updates:5e40f07d31e49774",
+        "title": "Schedule for Round-3 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[UNANI])-2026/14 Dated 05.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_14.pdf",
+        "date": "05/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-05T13:09:30.714Z"
+      },
+      {
+        "id": "Latest Updates:a8cca8eae6b08fd2",
+        "title": "Notice for Schedule of Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/13 Dated 05.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_13.pdf",
+        "date": "05/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-05T13:09:30.714Z"
+      },
+      {
+        "id": "Latest Updates:18768c5c270e1b8b",
+        "title": "Schedule for Round-3 Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/12 Dated 05.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_12.pdf",
+        "date": "05/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 3,
+        "detectedAt": "2026-12-05T13:09:30.714Z"
+      },
+      {
+        "id": "Latest Updates:691167aa730149a9",
+        "title": "Notice for Schedule of Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/11 Dated 05.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_11.pdf",
+        "date": "05/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 4,
+        "detectedAt": "2026-12-05T13:09:30.714Z"
+      },
+      {
+        "id": "Latest Updates:99fac852a4903396",
+        "title": "Schedule for Round-3 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/10 Dated 05.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_10.pdf",
+        "date": "05/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 5,
+        "detectedAt": "2026-12-05T13:09:30.714Z"
+      },
+      {
+        "id": "Latest Updates:3e506933e3dd0eec",
+        "title": "Revised Document Verification Schedule for PGMAC-2026 Round-2 (Adv. No. BCECEB(PGMAC)-2026/06 Dated 30.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_06.pdf",
+        "date": "30/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-30T16:04:49.440Z"
+      },
+      {
+        "id": "Latest Updates:47d71c74a0b5c1c1",
+        "title": "Notice for Document Verificatioin for the post of Senior Resident /Tutor Under Health Department (Adv. No. BCECEB(Health(SR)(III))-2026/04 Dated 28.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_3SR26_04.pdf",
+        "date": "28/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-28T10:03:13.745Z"
+      },
+      {
+        "id": "Latest Updates:b35bb620946111be",
+        "title": "Details of Document Verificatioin for the post of Senior Resident /Tutor Under Health Department (Adv. No. BCECEB(Health(SR)(III))-2026/03 Dated 28.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_3SR26_03.pdf",
+        "date": "28/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 1,
+        "detectedAt": "2026-11-28T10:03:13.745Z"
+      },
+      {
+        "id": "Latest Updates:407a51c2a6721cda",
+        "title": "Important Notice for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-2(Adv. No. BCECEB[UGMAC(Ayush)]-2026/12 Dated 24.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_12.pdf",
+        "date": "24/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-24T20:51:52.262Z"
+      },
+      {
+        "id": "Latest Updates:703947cb1dda127e",
+        "title": "Details for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-2(Adv. No. BCECEB[UGMAC(Ayush)]-2026/11 Dated 24.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_11.pdf",
+        "date": "24/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 1,
+        "detectedAt": "2026-11-24T20:51:52.262Z"
+      },
+      {
+        "id": "Latest Updates:e5a458c748b48801",
+        "title": "Schedule for Round-2 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/09 Dated 24.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_09.pdf",
+        "date": "24/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 2,
+        "detectedAt": "2026-11-24T20:51:52.262Z"
+      },
+      {
+        "id": "Latest Updates:4d2f90b6741d0406",
+        "title": "Schedule for Round-2 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/08 Dated 24.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_08.pdf",
+        "date": "24/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 3,
+        "detectedAt": "2026-11-24T20:51:52.262Z"
+      },
+      {
+        "id": "Latest Updates:5fc55a142f5790d9",
+        "title": "Provisional Merit List of Eligible and Not Eligible Candidates for the Post of DENTISTRY after Document Verification of Senior Resident / Tutor Under Health Department (Adv. No. BCECEB(Health(SR))-2026(II)/07 Dated 23.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_2SR26_07.pdf",
+        "date": "23/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-23T12:18:33.041Z"
+      },
+      {
+        "id": "Latest Updates:cda34fc9f0ebc027",
+        "title": "Revised Schedule for Registration-cum-Choice Filling for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (AYURVEDA) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/07 Dated 21.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_07.pdf",
+        "date": "21/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-21T14:57:42.800Z"
+      },
+      {
+        "id": "Latest Updates:fe96096102443dd5",
+        "title": "Important Notice Sechedule for PGMAC-2026 Round-2 Counselling (Adv. No. BCECEB(PGMAC)-2026/05 Dated 21.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_05.pdf",
+        "date": "21/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 1,
+        "detectedAt": "2026-11-21T14:57:42.800Z"
+      },
+      {
+        "id": "Latest Updates:5b53fc2beb674fec",
+        "title": "Important Notice Regarding Round-2 Counselling of PGMAC-2026 (Adv. No. BCECEB(PGMAC)-2026/04 Dated 18.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_04.pdf",
+        "date": "18/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-18T20:54:08.573Z"
+      },
+      {
+        "id": "Latest Updates:e74f795011375689",
+        "title": "Important Notice for of Registration-cum-Choice Filling for Stray Vacancy Round of Post Gradudate Dental Courses (PGDAC)-2026 (Adv. No. BCECEB(PGDAC)-2026/10 Dated 17.11.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGDAC26_10.pdf",
+        "date": "17/11/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-11-17T12:58:47.734Z"
       }
     ]
   },
@@ -3655,9 +3655,29 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-05T13:10:59.406Z",
+    "lastUpdatedDate": "2026-12-08T23:25:13.143Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:b41752a97bc5098a",
+        "title": "NOTICE : ROUND 3 REGISTRATION & SUBMISSION OF COURSE PREFERENCES & RESIGNATION OF ROUND 1 / ROUND 2 ADMITTED SEAT FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
+        "link": "https://drive.google.com/file/d/19jhE51UDsKhPbr7MtlhZmc6rtVOC6QPL/view?usp=drivesdk",
+        "date": "08/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-08T23:25:13.143Z"
+      },
+      {
+        "id": "PG MEDICAL:b41752a97bc5098a",
+        "title": "NOTICE : ROUND 3 REGISTRATION & SUBMISSION OF COURSE PREFERENCES & RESIGNATION OF ROUND 1 / ROUND 2 ADMITTED SEAT FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
+        "link": "https://drive.google.com/file/d/19jhE51UDsKhPbr7MtlhZmc6rtVOC6QPL/view?usp=drivesdk",
+        "date": "08/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 424,
+        "detectedAt": "2026-12-08T23:25:13.143Z"
+      },
       {
         "id": "OVERALL:3053f8efbbfe732c",
         "title": "ROUND 2 PROVISIONAL ALLOTMENT LIST OF PG MEDICAL COURSES - (2026 - 2027)",
@@ -3836,26 +3856,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 416,
-        "detectedAt": "2026-12-03T04:15:30.693Z"
-      },
-      {
-        "id": "PG MEDICAL:583e47d7905a753a",
-        "title": "NOTICE : ROUND 2 ELIGIBLE CANDIDATES LIST FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
-        "link": "https://drive.google.com/file/d/12dqvRLEyXSZ2BNdcgmCtd5hIyTr_Nm6e/view?usp=sharing",
-        "date": "02/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 417,
-        "detectedAt": "2026-12-03T04:15:30.693Z"
-      },
-      {
-        "id": "PG MEDICAL:c1e5830a337a686d",
-        "title": "REVISED VACANCIES IN PG MEDICAL COURSES AFTER ROUND 1",
-        "link": "https://drive.google.com/file/d/1gCg5XnWawAR22nX6Go8zrvzZtTYgHSOJ/view?usp=sharing",
-        "date": "02/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 418,
         "detectedAt": "2026-12-03T04:15:30.693Z"
       },
       {
