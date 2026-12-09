@@ -67,7 +67,7 @@
       "1b38805b833aacae",
       "d56ee248b327794b"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:21.784Z",
+    "lastCheckedAt": "2026-12-09T07:51:01.897Z",
     "status": "ok"
   },
   "nta-neet": {
@@ -119,7 +119,7 @@
       "9627acb28c84a467",
       "358540bee95bcea0"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:22.540Z",
+    "lastCheckedAt": "2026-12-09T07:51:02.501Z",
     "status": "ok"
   },
   "nmc": {
@@ -935,7 +935,7 @@
       "nmc-1022",
       "nmc-1021"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:23.293Z",
+    "lastCheckedAt": "2026-12-09T07:51:03.106Z",
     "status": "error",
     "error": "HTTP 301"
   },
@@ -1591,7 +1591,7 @@
       "cf453f41c2ef675f",
       "3a0b5e2e02f52a7d"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:32.338Z",
+    "lastCheckedAt": "2026-12-09T07:51:06.549Z",
     "status": "ok"
   },
   "jharkhand": {
@@ -1961,7 +1961,7 @@
       "7ae77b8e8aef2c7b",
       "6fddd78218ed37af"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:39.202Z",
+    "lastCheckedAt": "2026-12-09T07:51:10.958Z",
     "status": "ok"
   },
   "punjab": {
@@ -2118,7 +2118,7 @@
       "c576403a3b551bb8",
       "4765f0e1b02be7d2"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:40.311Z",
+    "lastCheckedAt": "2026-12-09T07:51:11.967Z",
     "status": "ok"
   },
   "telangana-knruhs": {
@@ -2204,7 +2204,7 @@
       "4eb876f089c0bb3a",
       "1c638673ab8e3045"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:49.959Z",
+    "lastCheckedAt": "2026-12-09T07:51:18.029Z",
     "status": "error",
     "error": "HTTP 404"
   },
@@ -2267,7 +2267,7 @@
       "aed874135e1b35a3",
       "e082b3783579e477"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:52.191Z",
+    "lastCheckedAt": "2026-12-09T07:51:24.548Z",
     "status": "ok"
   },
   "tamil-nadu": {
@@ -2440,11 +2440,12 @@
       "ba01dbc0d7c0bae0",
       "89aa274e35efa6d2"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:52.620Z",
+    "lastCheckedAt": "2026-12-09T07:51:25.147Z",
     "status": "ok"
   },
   "andhra-pradesh-uhsap": {
     "seenIds": [
+      "0f82e9707d5c7ce4",
       "8e7da9d1c01b6de2",
       "d0cb31c88fdbf7fe",
       "aa604b090ac94518",
@@ -2455,6 +2456,7 @@
       "a86e3261ef83fc02",
       "ee0b7bca40d30bab",
       "a4f4eee362cdbd5e",
+      "4fcd5242b115eff4",
       "18acb669f0149c46",
       "3ca0546751200239",
       "3181fdd65052f463",
@@ -2771,7 +2773,7 @@
       "a970b3c5837c37d2",
       "1b708801c7b9455f"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:54.676Z",
+    "lastCheckedAt": "2026-12-09T07:51:27.167Z",
     "status": "ok"
   },
   "tripura": {
@@ -2786,7 +2788,7 @@
       "ea6f966853c7b408",
       "46ffbba8169e8776"
     ],
-    "lastCheckedAt": "2026-12-08T23:21:03.437Z",
+    "lastCheckedAt": "2026-12-09T07:52:35.068Z",
     "status": "error",
     "error": "Proxy HTTP 502"
   },
@@ -3046,7 +3048,7 @@
       "de2d8bf40e3b8aeb",
       "7d42119096dc1ad8"
     ],
-    "lastCheckedAt": "2026-12-08T23:21:03.750Z",
+    "lastCheckedAt": "2026-12-09T07:52:35.501Z",
     "status": "ok"
   },
   "haryana-dmer": {
@@ -3317,7 +3319,7 @@
       "e7e082c2c270b73c",
       "7e8d0dc7ca7c7ae2"
     ],
-    "lastCheckedAt": "2026-12-08T23:21:54.063Z",
+    "lastCheckedAt": "2026-12-09T07:53:25.344Z",
     "status": "error",
     "error": "Request timed out"
   },
@@ -3456,7 +3458,7 @@
       "9e111277a2d01863",
       "d99c347a81191c50"
     ],
-    "lastCheckedAt": "2026-12-08T23:22:21.446Z",
+    "lastCheckedAt": "2026-12-09T07:54:19.383Z",
     "status": "ok"
   },
   "manipur": {
@@ -3637,7 +3639,7 @@
       "Latest Notifications:4393a3b253e8240d",
       "Latest Notifications:2139c24903c22572"
     ],
-    "lastCheckedAt": "2026-12-08T23:22:22.914Z",
+    "lastCheckedAt": "2026-12-09T07:54:21.050Z",
     "status": "ok"
   },
   "meghalaya": {
@@ -3835,7 +3837,7 @@
       "b17ebf315c61f626",
       "087dd4f7f2d79c10"
     ],
-    "lastCheckedAt": "2026-12-08T23:22:33.142Z",
+    "lastCheckedAt": "2026-12-09T07:54:30.185Z",
     "status": "error",
     "error": "Proxy HTTP 502"
   },
@@ -3927,7 +3929,7 @@
       "afmc-pune-126",
       "afmc-pune-123"
     ],
-    "lastCheckedAt": "2026-12-08T23:22:34.980Z",
+    "lastCheckedAt": "2026-12-09T07:54:33.837Z",
     "status": "ok"
   },
   "jammu-kashmir": {
@@ -5152,7 +5154,7 @@
       "d9bdabe10750d379",
       "1a6dcd8e90d5c3b6"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:42.726Z",
+    "lastCheckedAt": "2026-12-09T07:55:41.394Z",
     "status": "error",
     "error": "Proxy HTTP 502"
   },
@@ -5351,7 +5353,7 @@
       "Latest Updates:d949fe8de339ba5b",
       "Latest Updates:c51d24bdf701fabf"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:45.804Z",
+    "lastCheckedAt": "2026-12-09T07:55:43.671Z",
     "status": "ok"
   },
   "bihar-ugmac": {
@@ -5384,7 +5386,7 @@
       "UGMAC:29baaa62487ae4fe",
       "UGMAC:912a8b9b7ff7a37a"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:46.101Z",
+    "lastCheckedAt": "2026-12-09T07:55:43.925Z",
     "status": "ok"
   },
   "mp-latest-instructions": {
@@ -5468,8 +5470,9 @@
       "Latest Instructions:6840a4793fa07648",
       "Latest Instructions:6bf93c84a547379d"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:48.124Z",
-    "status": "ok"
+    "lastCheckedAt": "2026-12-09T07:55:50.562Z",
+    "status": "error",
+    "error": "fetch failed"
   },
   "mp-counselling-schedule": {
     "seenIds": [
@@ -5480,8 +5483,9 @@
       "Counselling Schedule:cdc71e56ef143c41",
       "Counselling Schedule:dadb06cb5e49ddb2"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:48.624Z",
-    "status": "ok"
+    "lastCheckedAt": "2026-12-09T07:55:55.823Z",
+    "status": "error",
+    "error": "fetch failed"
   },
   "mp-seat-charts": {
     "seenIds": [
@@ -5493,8 +5497,9 @@
       "Seat Charts:5c12d7c626444b91",
       "Seat Charts:05573dec521ec6b2"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:48.895Z",
-    "status": "ok"
+    "lastCheckedAt": "2026-12-09T07:56:01.085Z",
+    "status": "error",
+    "error": "fetch failed"
   },
   "mp-state-merit": {
     "seenIds": [
@@ -5508,8 +5513,9 @@
       "State Merit:93b00271cc8a37ba",
       "State Merit:78f68182eb0a2606"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:49.164Z",
-    "status": "ok"
+    "lastCheckedAt": "2026-12-09T07:56:06.347Z",
+    "status": "error",
+    "error": "fetch failed"
   },
   "mp-rule-book": {
     "seenIds": [
@@ -5519,8 +5525,9 @@
       "Rule Book / Steps / User Manual:17d1850b86b542bf",
       "Rule Book / Steps / User Manual:6840a4793fa07648"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:49.442Z",
-    "status": "ok"
+    "lastCheckedAt": "2026-12-09T07:56:11.609Z",
+    "status": "error",
+    "error": "fetch failed"
   },
   "mp-allotment-list": {
     "seenIds": [
@@ -5532,8 +5539,9 @@
       "Allotment List:f73017a77fec3eb6",
       "Allotment List:e77be08ea25f8c63"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:49.709Z",
-    "status": "ok"
+    "lastCheckedAt": "2026-12-09T07:56:16.871Z",
+    "status": "error",
+    "error": "fetch failed"
   },
   "delhi-fmsc": {
     "seenIds": [
@@ -5623,7 +5631,7 @@
       "a292d3770f673b27",
       "ca4681ddf1f210c7"
     ],
-    "lastCheckedAt": "2026-12-08T23:23:50.828Z",
+    "lastCheckedAt": "2026-12-09T07:56:17.982Z",
     "status": "ok"
   },
   "uttarakhand": {
@@ -5800,7 +5808,7 @@
       "68c63956e496bcf6",
       "e9a209608198e1cb"
     ],
-    "lastCheckedAt": "2026-12-08T23:25:00.632Z",
+    "lastCheckedAt": "2026-12-09T07:57:26.546Z",
     "status": "ok"
   },
   "odisha-ojee": {
@@ -5894,7 +5902,7 @@
       "OJEE:0a02274c1c71a773",
       "OJEE:d39d81a321f123dc"
     ],
-    "lastCheckedAt": "2026-12-08T23:25:02.867Z",
+    "lastCheckedAt": "2026-12-09T07:57:29.680Z",
     "status": "ok"
   },
   "odisha-dme": {
@@ -6293,7 +6301,7 @@
       "DME Odisha:cba9ba0bdfd7be99",
       "DME Odisha:4c5cbab78432a0f9"
     ],
-    "lastCheckedAt": "2026-12-08T23:25:05.788Z",
+    "lastCheckedAt": "2026-12-09T07:57:31.948Z",
     "status": "ok"
   },
   "arunachal-pradesh-dmet": {
@@ -6309,7 +6317,7 @@
       "44ca9f5e426063d0",
       "7c294415f64e9f3a"
     ],
-    "lastCheckedAt": "2026-12-08T23:25:11.064Z",
+    "lastCheckedAt": "2026-12-09T07:57:36.862Z",
     "status": "error",
     "error": "Proxy HTTP 403"
   },
@@ -6462,11 +6470,12 @@
       "81b4cb3e42bfe808",
       "423284d3268d1b09"
     ],
-    "lastCheckedAt": "2026-12-08T23:25:12.679Z",
+    "lastCheckedAt": "2026-12-09T07:57:38.389Z",
     "status": "ok"
   },
   "puducherry": {
     "seenIds": [
+      "OVERALL:6d50c2abb1c44119",
       "OVERALL:b41752a97bc5098a",
       "OVERALL:3053f8efbbfe732c",
       "OVERALL:5546e91f0f453621",
@@ -7125,6 +7134,7 @@
       "UG NON-NEET:cf17e37c2acb9236",
       "UG NON-NEET:85169827dd40aef3",
       "UG NON-NEET:52dd54bcd0b46d2e",
+      "UG NEET:6d50c2abb1c44119",
       "UG NEET:485433a39cb2dd41",
       "UG NEET:2a3f6d66b9b25e0d",
       "UG NEET:cd3ec4c467410833",
@@ -7379,7 +7389,7 @@
       "UG NON-NEET:11c61cb1010ea753",
       "UG NON-NEET:9ba9fbc1bca3c64b"
     ],
-    "lastCheckedAt": "2026-12-08T23:25:13.145Z",
+    "lastCheckedAt": "2026-12-09T07:57:39.069Z",
     "status": "ok"
   },
   "uttar-pradesh": {
@@ -10385,7 +10395,7 @@
       "374d819768e582e9",
       "68c77c2b037bdac1"
     ],
-    "lastCheckedAt": "2026-12-08T23:26:51.008Z",
+    "lastCheckedAt": "2026-12-09T07:59:16.073Z",
     "status": "error",
     "error": "This operation was aborted"
   },
@@ -10632,7 +10642,7 @@
       "10d3976a81517893",
       "278f67ffe7778700"
     ],
-    "lastCheckedAt": "2026-12-08T23:24:58.819Z",
+    "lastCheckedAt": "2026-12-09T07:57:25.586Z",
     "status": "error",
     "error": "Proxy HTTP 502"
   },
@@ -10999,8 +11009,9 @@
       "724bfda589d3216e",
       "79fc073857294e8e"
     ],
-    "lastCheckedAt": "2026-12-08T23:21:56.133Z",
-    "status": "ok"
+    "lastCheckedAt": "2026-12-09T07:54:05.845Z",
+    "status": "error",
+    "error": "This operation was aborted"
   },
   "karnataka-kea": {
     "lastCheckedAt": "2026-07-31T04:04:38.850Z",
@@ -11065,7 +11076,7 @@
       "6422241b5da30402",
       "428e87377b19edfd"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:20.276Z",
+    "lastCheckedAt": "2026-12-09T07:51:00.531Z",
     "status": "ok"
   },
   "himachal-mbbs-bds-counselling": {
@@ -11168,7 +11179,7 @@
       "MBBS/BDS Counselling:507324093d81ee73",
       "MBBS/BDS Counselling:05c4b85bc3592690"
     ],
-    "lastCheckedAt": "2026-12-08T23:25:15.137Z",
+    "lastCheckedAt": "2026-12-09T07:57:41.236Z",
     "status": "ok"
   },
   "gujarat-home": {
@@ -11594,7 +11605,7 @@
       "00a6167e3535a4cc",
       "93ce45531a887480"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:29.069Z",
+    "lastCheckedAt": "2026-12-09T07:51:05.269Z",
     "status": "ok"
   },
   "gujarat-notification": {
@@ -11625,16 +11636,16 @@
       "Rules & Notification:df8b8b1b8554a43f",
       "Rules & Notification:f8b2d13e318c527c"
     ],
-    "lastCheckedAt": "2026-12-08T23:19:30.164Z",
+    "lastCheckedAt": "2026-12-09T07:51:05.523Z",
     "status": "ok"
   },
   "karnataka-kea-home": {
-    "lastCheckedAt": "2026-12-08T23:27:58.990Z",
+    "lastCheckedAt": "2026-12-09T08:00:23.721Z",
     "status": "error",
     "error": "Proxy HTTP 502"
   },
   "karnataka-ugneet2026": {
-    "lastCheckedAt": "2026-12-08T23:29:06.976Z",
+    "lastCheckedAt": "2026-12-09T08:01:31.307Z",
     "status": "error",
     "error": "Proxy HTTP 502"
   }

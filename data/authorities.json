@@ -2188,9 +2188,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-08T23:19:54.673Z",
+    "lastUpdatedDate": "2026-12-09T07:51:27.164Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "0f82e9707d5c7ce4",
+        "title": "09-12-2026: PG (Dental) Admissions 2026-27 - Notice regarding Refund of Security Deposit",
+        "link": "https://drntr.uhsap.in/index/notification/20261209112037090.pdf",
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-09T07:51:27.164Z"
+      },
       {
         "id": "8e7da9d1c01b6de2",
         "title": "08-12-2026: MPT Phase-I Web Options Notification 2026-27 MD(Ayurveda) Phase-II College Wise Allotments 2026-27 MPT 2026-27 Final Merit list MPT 2026-27 List of Re-Upload Candidates MPT 2026-27 List of Not Eligible Candidates MPT 2026-27 List of Fee paid but application not submitted MPT Admissions Seat Matrix and Net Group 2026-27",
@@ -2352,6 +2362,16 @@
         "detectedAt": "2026-12-08T23:19:54.673Z"
       },
       {
+        "id": "4fcd5242b115eff4",
+        "title": "24-11-2026: UG AYUSH Courses 2026-27 - CQ - Stray Vacancy Round College Wise Allotments",
+        "link": "https://drntr.uhsap.in/index/notification/20261124182505900.pdf",
+        "date": "24/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 11,
+        "detectedAt": "2026-12-09T07:51:27.164Z"
+      },
+      {
         "id": "1fb364c806837ea4",
         "title": "23-11-2026: PG (Dental) MQ 2026-27 - Notification for Inviting online application forms for Stray Vacancy Round-1 PG (Dental) CQ 2026-27 - Notification for Inviting online application forms for Stray Vacancy Round-1 MDS MQ 2026-27 - Stray Round College wise Allotments List MDS CQ 2026-27 - Stray Round College wise Allotments List BDS-MQ-2026-27-PROVISIONAL MERIT POSITION OF APPLIED CANDIDATES -AFTER VERIFICATION OF UPLOADED CERTIFICATES VIDE THIS OFFICE NOTIFICATION DT.20-11-2026 BDS-2026-27- List of Vacacies for Special Stray Round-2 UG AYUSH Courses 2026-27 - CQ - Stray Vacancy Round Web Options Notification BDS-CQ -2026-27- Notification for Web options UNDER Spl Stray Round-2",
         "link": "https://drntr.uhsap.in/index/notification/20261123194339710.pdf",
@@ -2370,26 +2390,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-11-23T12:15:04.291Z"
-      },
-      {
-        "id": "a1dedb22176f1f47",
-        "title": "21-11-2026: PG (Medical) MQ 2026-27 - Notification for S2&S3 seats Upgradation PG (Medical) CQ 2026-27 - Phase-II Web Options Notification for both In-service&Non-service PG (Medical) CQ 2026-27 - AU Non-service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats PG (Medical) CQ 2026-27 - AU Service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats PG (Medical) CQ 2026-27 - SVU Non-service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats PG (Medical) CQ 2026-27 - SVU Service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats PG (Medical) CQ 2026-27 - Minority Non-service Seat Matrix (2nd Phase) for Enhanced & Newly Sanctioned seats MD (Homoeo) Provisional Merit List 2026-27 MD (Homoeo) List of Re-Upload candidates 2026-27 MD (Homoeo) Fee paid but application not submitted list 2026-27 MD (Ayurveda) Provisional Merit List 2026-27 MD (Ayurveda) List of Re-Upload candidates MD (Ayurveda) Fee paid but application not submitted list 2026-27 BDS-2026-27-MQ- College Wise Alloments under Special Stray Round PG (Medical) Admissions 2026-27 - Notification on Free Exit for Phase-I joined candidates",
-        "link": "https://drntr.uhsap.in/index/notification/20261121222154328.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-21T20:50:23.184Z"
-      },
-      {
-        "id": "2a2c228fb89dc7bd",
-        "title": "21-11-2026: MD (Homoeo) Provisional Merit List 2026-27 MD (Homoeo) List of Re-Upload candidates 2026-27 MD (Homoeo) Fee paid but application not submitted list 2026-27 MD (Ayurveda) Provisional Merit List 2026-27 MD (Ayurveda) List of Re-Upload candidates MD (Ayurveda) Fee paid but application not submitted list 2026-27 BDS-2026-27-MQ- College Wise Alloments under Special Stray Round PG (Medical) Admissions 2026-27 - Notification on Free Exit for Phase-I joined candidates",
-        "link": "https://drntr.uhsap.in/index/notification/20261121183727947.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-21T14:53:28.765Z"
       }
     ]
   },
@@ -3655,9 +3655,29 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-08T23:25:13.143Z",
+    "lastUpdatedDate": "2026-12-09T07:57:39.066Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:6d50c2abb1c44119",
+        "title": "NOTICE : SPECIAL STRAY-2 ROUND REGISTRATION FOR UG NEET- M.B.B.S. COURSE VACANCIES UNDER MANAGEMENT QUOTA & FRESH APPLICATION FOR M.B.B.S. - MANAGEMENT QUOTA",
+        "link": "https://drive.google.com/file/d/1ziB9eLGLfOrSmK1USR6ebELgsaXkE3fL/view?usp=sharing",
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-09T07:57:39.066Z"
+      },
+      {
+        "id": "UG NEET:6d50c2abb1c44119",
+        "title": "NOTICE : SPECIAL STRAY-2 ROUND REGISTRATION FOR UG NEET- M.B.B.S. COURSE VACANCIES UNDER MANAGEMENT QUOTA & FRESH APPLICATION FOR M.B.B.S. - MANAGEMENT QUOTA",
+        "link": "https://drive.google.com/file/d/1ziB9eLGLfOrSmK1USR6ebELgsaXkE3fL/view?usp=sharing",
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 659,
+        "detectedAt": "2026-12-09T07:57:39.066Z"
+      },
       {
         "id": "OVERALL:b41752a97bc5098a",
         "title": "NOTICE : ROUND 3 REGISTRATION & SUBMISSION OF COURSE PREFERENCES & RESIGNATION OF ROUND 1 / ROUND 2 ADMITTED SEAT FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
@@ -3836,26 +3856,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 1,
-        "detectedAt": "2026-12-03T04:15:30.693Z"
-      },
-      {
-        "id": "OVERALL:c1e5830a337a686d",
-        "title": "REVISED VACANCIES IN PG MEDICAL COURSES AFTER ROUND 1",
-        "link": "https://drive.google.com/file/d/1gCg5XnWawAR22nX6Go8zrvzZtTYgHSOJ/view?usp=sharing",
-        "date": "02/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "detectedAt": "2026-12-03T04:15:30.693Z"
-      },
-      {
-        "id": "PG MEDICAL:b9e71b52d70788db",
-        "title": "ROUND 2 ELIGIBLE CANDIDATES LIST FOR NEET-PG MEDICAL (M.D./M.S.) ADMISSIONS (2026 - 2027)",
-        "link": "https://centacpuducherry.in/htmlpages/2026/PgMedical_2026/Round_2_eligible_list.html",
-        "date": "02/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 416,
         "detectedAt": "2026-12-03T04:15:30.693Z"
       },
       {
