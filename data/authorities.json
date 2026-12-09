@@ -217,9 +217,19 @@
     "category": "central",
     "officialLink": "https://mcc.nic.in/ug-medical-counselling/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-20T17:43:06.266Z",
+    "lastUpdatedDate": "2026-12-09T23:14:25.314Z",
     "pinned": true,
     "notices": [
+      {
+        "id": "d7b9748181a7ab33",
+        "title": "CLEAR VACANCY SECOND STRAY VACANCY ROUND OF UG COUNSELLING 2026 FOR MBBS",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261209806189493.pdf",
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-09T23:14:25.314Z"
+      },
       {
         "id": "495a90c63b1f44c3",
         "title": "Final Allotment Result for UG Round 6",
@@ -408,16 +418,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 1,
-        "detectedAt": "2026-09-25T11:41:54.575Z"
-      },
-      {
-        "id": "1e8d0ddac9182ccf",
-        "title": "CLEAR VACANCY ROUND 3 (MBBS BDS B.SC NURSING) – UG COUNSELLING 2026",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/202609251768661500.pdf",
-        "date": "25/09/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
         "detectedAt": "2026-09-25T11:41:54.575Z"
       }
     ]
@@ -1420,9 +1420,19 @@
     "category": "state",
     "officialLink": "https://tnmedicalselection.net/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-23T12:15:02.220Z",
+    "lastUpdatedDate": "2026-12-09T23:14:41.563Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "1953795d4c5eb767",
+        "title": "TENTATIVE SPEICAL STRAY VACANCY ROUND II COUNSELLING SCHEDULE FOR ADMISSION TO MBBS DEGREE COURSE ALONE 2026 - 2027 SESSION",
+        "link": "https://tnmedicalselection.net/news/09122026064919.pdf",
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-09T23:14:41.563Z"
+      },
       {
         "id": "9325a55e15501a6a",
         "title": "92.5% - CLICK HERE TO DOWNLOAD ALLOTMENT ORDER FOR SPEICAL STRAY ROUND II ONLINE COUNSELLING OF BDS COURSE (GOVERNMENT / MANAGEMENT QUOTA) 2026 - 2027 SESSION)",
@@ -1611,16 +1621,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 1,
-        "detectedAt": "2026-10-22T10:29:43.773Z"
-      },
-      {
-        "id": "cb3a3e9062d6c30e",
-        "title": "MQ - Provisional List of Candidates allotted for MBBS/BDS (Management Quota) Course Session :2026 - 2027 on - 22.10.2026",
-        "link": "https://tnmedicalselection.net/news/22102026031440.pdf",
-        "date": "22/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
         "detectedAt": "2026-10-22T10:29:43.773Z"
       }
     ]
@@ -3309,9 +3309,19 @@
     "category": "state",
     "officialLink": "https://jceceb.jharkhand.gov.in/Links/counselling.aspx",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-04T05:29:33.922Z",
+    "lastUpdatedDate": "2026-12-09T23:14:36.294Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "965e3ac936850332",
+        "title": "Advt. No. 133 dated-09.12.2026 Important information regarding Schedule of Second Stray Vacancy Round of Online Counselling for admission in M.B.B.S. Course",
+        "link": "https://jceceb.jharkhand.gov.in/con_notice/836.pdf",
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-09T23:14:36.294Z"
+      },
       {
         "id": "a993c2976ee8ea5f",
         "title": "Advt. No. 131 dated-03.12.2026 Notice regarding 2nd Round of Online Counselling for NEET (PG)-2026 All India & NRI Quota Seats of Laxmi Chandravansi Medical College & Hospital, Bishrampur, Palamu and Netaji Subhas Medical College and Hospital, Adityapur, Seraikela-Kharsawan on the basis of NEET PG - 2026 Result",
@@ -3510,16 +3520,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 1,
-        "detectedAt": "2026-10-27T16:16:43.067Z"
-      },
-      {
-        "id": "50d176a8d3d4f7d8",
-        "title": "Advt. No. 113 dated-27.10.2026 Important Notice regarding 3rd Round of Online Counselling for Post-Graduate Dental State Quota seats on the basis of NEET (MDS)-2026 Result",
-        "link": "https://jceceb.jharkhand.gov.in/con_notice/816.pdf",
-        "date": "27/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
         "detectedAt": "2026-10-27T16:16:43.067Z"
       }
     ]
@@ -4719,7 +4719,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-07T11:24:24.556Z",
+    "lastUpdatedDate": "2026-12-09T23:15:55.936Z",
     "pinned": false,
     "notices": [
       {
@@ -6915,9 +6915,19 @@
     "category": "state",
     "officialLink": "https://wbmcc.nic.in/ug-medical-dental-counselling/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-20T08:59:14.543Z",
+    "lastUpdatedDate": "2026-12-09T23:14:41.116Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "41b06d183e908649",
+        "title": "Second Stray Round for MBBS Schedule",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/12/202612091698495215.pdf",
+        "date": "09/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 5,
+        "detectedAt": "2026-12-09T23:14:41.116Z"
+      },
       {
         "id": "6dcdaf96c8b566c2",
         "title": "Provisional List of Candidates for Round 6 (BDS)",
@@ -6937,6 +6947,16 @@
         "source": "Direct from Website",
         "batchIndex": 5,
         "detectedAt": "2026-11-17T12:55:04.715Z"
+      },
+      {
+        "id": "4be7b2d5975b0eb2",
+        "title": "Round 6 for BDS Schedule",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/11/202611172023163106.pdf",
+        "date": "17/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 6,
+        "detectedAt": "2026-12-09T23:14:41.116Z"
       },
       {
         "id": "bc36ec8169e8e79e",
@@ -6987,6 +7007,16 @@
         "source": "Direct from Website",
         "batchIndex": 5,
         "detectedAt": "2026-11-02T18:44:55.935Z"
+      },
+      {
+        "id": "8069cad6c82d83f1",
+        "title": "Special Stray Round for MBBS and Round 5 for BDS Schedule",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/11/202611022040605503.pdf",
+        "date": "02/11/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 8,
+        "detectedAt": "2026-12-09T23:14:41.116Z"
       },
       {
         "id": "6d8d80353dbea910",
@@ -7087,36 +7117,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-09-12T11:09:01.574Z"
-      },
-      {
-        "id": "30a9aa8b960dc8cd",
-        "title": "Formal Course Start Notice",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/09/202609111613254601.pdf",
-        "date": "11/09/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-09-11T09:57:03.088Z"
-      },
-      {
-        "id": "5376ebf5a0917d16",
-        "title": "Urgent notice dated 09-09-2026",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/09/202609101921626258.pdf",
-        "date": "10/09/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-09-10T13:27:11.251Z"
-      },
-      {
-        "id": "f677936c3465f333",
-        "title": "Urgent notice dated 09-09-2026",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/09/202609091994576625.pdf",
-        "date": "09/09/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-09-09T16:14:18.619Z"
       }
     ]
   },
