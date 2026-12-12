@@ -2188,9 +2188,29 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-11T21:47:51.930Z",
+    "lastUpdatedDate": "2026-12-12T11:46:31.046Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "a9875df10dec1ada",
+        "title": "12-12-2026: PG Medical - 2026-27 - In-Service Final FREE EXIT NOTIFICATION",
+        "link": "https://drntr.uhsap.in/index/notification/20261212123300200.pdf",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-12T11:46:31.046Z"
+      },
+      {
+        "id": "c4d80674d41b8c5d",
+        "title": "11-12-2026: Revised Notification for MBBS_BDS - 2026-27 - MQ - Second Stray Round counseling MBBS -2026-27 - Management Quota - Notification for Second Stray Round Counseling for vacant seats under NRI - Lapsed category",
+        "link": "https://drntr.uhsap.in/index/notification/20261212113054560.pdf",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-12T11:46:31.046Z"
+      },
       {
         "id": "f0cf82e4f03b5429",
         "title": "11-12-2026: MBBS -2026-27 - Management Quota - Notification for Second Stray Round Counseling for vacant seats under NRI - Lapsed category",
@@ -2362,34 +2382,14 @@
         "detectedAt": "2026-12-11T21:47:51.930Z"
       },
       {
-        "id": "3181fdd65052f463",
-        "title": "24-11-2026: UG AYUSH Courses 2026-27 - CQ - Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ & MQ - Stray Vacancy Round Web Options Notification PG (Medical) MQ 2026-27 - Phase-II Web Options Notification PG (Medical) MQ Seat Matrix 2026-27 (including Enhanced&Newly Sanctioned Seats) PG (Medical) MQ 2026-27 - Corrigendum BDS-2026-27-CQ- College Wise Alloments under Special Stray Round-2 MSC-NURSING-COLLEGE WISE ALLOTMENTS-MOP UP ROUND-2026-27 PG (Medical) CQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling (In-service) PG (Medical) CQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling (Non-service) PG (Medical) MQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling",
-        "link": "https://drntr.uhsap.in/index/notification/20261124182505900.pdf",
-        "date": "24/11/2026",
+        "id": "cdabe3fe1eb063d2",
+        "title": "25-11-2026: UG AYUSH Courses 2026-27 - MQ - Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ- Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ & MQ - Notification for Re-Inviting Online Application MDS MQ 2026-27 - Web Options Notification for Stray vacancy Round-1 MDS CQ 2026-27 - Web Options Notification for Stray vacancy Round-1 PG (Dental) CQ 2026-27 - List of Not Reported Candidates after Stray Vacancy Round Counselling PG (Dental) MQ 2026-27 - Addendum to Stray Eligible candidates List MPTCET 2026-27 - RANK WISE RESULTS PG (Medical) CQ 2026-27 - MRC List of In-service Phase-II PG (Medical) CQ 2026-27 - MRC List of Non-service Phase-II PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (Non-service) PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (In-service) MD(Homoeo) & MD(Ayurveda) Phase-I Web options Notification 2026-27 MD(Ayurveda) Final Merit List 2026-27 MD(Homoeo) Final Merit List 2026-27 MD(Ayurveda) SVU Region Seat Matrix 2026-27 MD(Ayurveda) AU region Seat Matrix 2026-27 MD(Ayurveda) SVU Net 2026-27 MD(Ayurveda) AU Net 2026-27",
+        "link": "https://drntr.uhsap.in/index/notification/20261125194651210.pdf",
+        "date": "25/11/2026",
         "sortTs": null,
         "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-24T20:47:35.883Z"
-      },
-      {
-        "id": "0d0eeb78be0d9986",
-        "title": "24-11-2026: MSC-NURSING-COLLEGE WISE ALLOTMENTS-MOP UP ROUND-2026-27 PG (Medical) CQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling (In-service) PG (Medical) CQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling (Non-service) PG (Medical) MQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling",
-        "link": "https://drntr.uhsap.in/index/notification/20261124125924710.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-24T10:18:24.659Z"
-      },
-      {
-        "id": "3ca0546751200239",
-        "title": "24-11-2026: UG AYUSH Courses 2026-27 - CQ - Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ & MQ - Stray Vacancy Round Web Options Notification PG (Medical) MQ 2026-27 - Phase-II Web Options Notification PG (Medical) MQ Seat Matrix 2026-27 (including Enhanced&Newly Sanctioned Seats) PG (Medical) MQ 2026-27 - Corrigendum BDS-2026-27-CQ- College Wise Alloments under Special Stray Round-2 MSC-NURSING-COLLEGE WISE ALLOTMENTS-MOP UP ROUND-2026-27 PG (Medical) CQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling (In-service) PG (Medical) CQ 2026-27 - List of Not Reported & Free Exit candidates after Phase-I Counselling (Non-service)",
-        "link": "https://drntr.uhsap.in/index/notification/20261124182505900.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 9,
-        "detectedAt": "2026-12-05T13:05:59.745Z"
+        "batchIndex": 13,
+        "detectedAt": "2026-12-12T11:46:31.046Z"
       }
     ]
   },
@@ -2400,9 +2400,19 @@
     "category": "state",
     "officialLink": "https://admission.bfuhsonline.ac.in/mbbs_bds/mbbsbds.asp",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-12T16:40:59.736Z",
+    "lastUpdatedDate": "2026-12-12T11:46:12.926Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "36aeb5d78dd30233",
+        "title": "Schedule for Special Round for MBBS under NEET - UG 2026 Online Punjab State Counselling",
+        "link": "https://admission.bfuhsonline.ac.in/MBBS2026/6th%20schedule%20UGneet2026.pdf",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-12T11:46:12.926Z"
+      },
       {
         "id": "e04fc2bf0f72df17",
         "title": "Regarding revised seat allotment against the vacant seat under the 5th Round of Online Counselling for admission to the BDS Course, Session 2026.",
@@ -2592,16 +2602,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-10-07T15:20:58.802Z"
-      },
-      {
-        "id": "e5ffc2dbbdbe6e24",
-        "title": "Click here to fill online choices for 3rd Round of online counselling for MBBS/BDS under NEET UG 2026",
-        "link": "https://bfuhs.smartpad.in/Registration/Default.aspx",
-        "date": "06/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-06T10:40:44.560Z"
       }
     ]
   },
@@ -3655,9 +3655,69 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-09T07:57:39.066Z",
+    "lastUpdatedDate": "2026-12-12T11:51:50.882Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:73332438324a31a7",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 3 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1CRpZMA85Wwmd46Aej3tiloIyGns_GfTO/view?usp=drivesdk",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-12T11:51:50.882Z"
+      },
+      {
+        "id": "OVERALL:14a4d2f4d940ea7c",
+        "title": "LIST OF VACANCIES IN PG MEDICAL COURSES AFTER ROUND 2)",
+        "link": "https://drive.google.com/file/d/14MBegLKFcQwf2FDtZUCt08KOHNuXcZFR/view?usp=sharing",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-12T11:51:50.882Z"
+      },
+      {
+        "id": "OVERALL:2e840889c57f30e4",
+        "title": "PG MEDICAL ADMITTED LIST - ROUND 2 - (2026 - 2027)",
+        "link": "https://drive.google.com/file/d/1l558LPSYXV5uAezOVhKn93gaJJJlhGBw/view?usp=sharing",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-12T11:51:50.882Z"
+      },
+      {
+        "id": "PG MEDICAL:73332438324a31a7",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 3 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1CRpZMA85Wwmd46Aej3tiloIyGns_GfTO/view?usp=drivesdk",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 428,
+        "detectedAt": "2026-12-12T11:51:50.882Z"
+      },
+      {
+        "id": "PG MEDICAL:14a4d2f4d940ea7c",
+        "title": "LIST OF VACANCIES IN PG MEDICAL COURSES AFTER ROUND 2)",
+        "link": "https://drive.google.com/file/d/14MBegLKFcQwf2FDtZUCt08KOHNuXcZFR/view?usp=sharing",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 429,
+        "detectedAt": "2026-12-12T11:51:50.882Z"
+      },
+      {
+        "id": "PG MEDICAL:2e840889c57f30e4",
+        "title": "PG MEDICAL ADMITTED LIST - ROUND 2 - (2026 - 2027)",
+        "link": "https://drive.google.com/file/d/1l558LPSYXV5uAezOVhKn93gaJJJlhGBw/view?usp=sharing",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 430,
+        "detectedAt": "2026-12-12T11:51:50.882Z"
+      },
       {
         "id": "OVERALL:6d50c2abb1c44119",
         "title": "NOTICE : SPECIAL STRAY-2 ROUND REGISTRATION FOR UG NEET- M.B.B.S. COURSE VACANCIES UNDER MANAGEMENT QUOTA & FRESH APPLICATION FOR M.B.B.S. - MANAGEMENT QUOTA",
@@ -3797,66 +3857,6 @@
         "source": "Direct from Website",
         "batchIndex": 423,
         "detectedAt": "2026-12-04T14:09:52.710Z"
-      },
-      {
-        "id": "OVERALL:1cea740b4e6c46b0",
-        "title": "NOTICE : REPORTING FOR ADMISSION OF CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1WJF0axaqGEZAynlROplYG7LDa7TxRM9_/view?usp=sharing",
-        "date": "03/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-12-04T05:34:39.485Z"
-      },
-      {
-        "id": "OVERALL:4012010ef8eaf1d6",
-        "title": "NOTICE : EXTENSION OF LAST DATE FOR PAYMENT OF TUITION FEE FOR CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1l3m31jJ-QEXLrx6N5rmBdSH8g1kD5_En/view?usp=sharing",
-        "date": "03/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-12-04T05:34:39.485Z"
-      },
-      {
-        "id": "PG MEDICAL:1cea740b4e6c46b0",
-        "title": "NOTICE : REPORTING FOR ADMISSION OF CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1WJF0axaqGEZAynlROplYG7LDa7TxRM9_/view?usp=sharing",
-        "date": "03/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 418,
-        "detectedAt": "2026-12-04T05:34:39.485Z"
-      },
-      {
-        "id": "PG MEDICAL:4012010ef8eaf1d6",
-        "title": "NOTICE : EXTENSION OF LAST DATE FOR PAYMENT OF TUITION FEE FOR CANDIDATES ALLOTTED IN ROUND 1 IN SRI VENKATESHWARAA MEDICAL COLLEGE AND RESEARCH INSTITUTE FOR PG MEDICAL (M.D./M.S) COURSES",
-        "link": "https://drive.google.com/file/d/1l3m31jJ-QEXLrx6N5rmBdSH8g1kD5_En/view?usp=sharing",
-        "date": "03/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 419,
-        "detectedAt": "2026-12-04T05:34:39.485Z"
-      },
-      {
-        "id": "OVERALL:b9e71b52d70788db",
-        "title": "ROUND 2 ELIGIBLE CANDIDATES LIST FOR NEET-PG MEDICAL (M.D./M.S.) ADMISSIONS (2026 - 2027)",
-        "link": "https://centacpuducherry.in/htmlpages/2026/PgMedical_2026/Round_2_eligible_list.html",
-        "date": "02/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-12-03T04:15:30.693Z"
-      },
-      {
-        "id": "OVERALL:583e47d7905a753a",
-        "title": "NOTICE : ROUND 2 ELIGIBLE CANDIDATES LIST FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
-        "link": "https://drive.google.com/file/d/12dqvRLEyXSZ2BNdcgmCtd5hIyTr_Nm6e/view?usp=sharing",
-        "date": "02/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-12-03T04:15:30.693Z"
       },
       {
         "id": "OVERALL:66226d4831aac2eb",
@@ -4719,7 +4719,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-11T04:42:21.154Z",
+    "lastUpdatedDate": "2026-12-12T11:47:52.332Z",
     "pinned": false,
     "notices": [
       {
