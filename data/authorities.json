@@ -4951,9 +4951,19 @@
     "category": "state",
     "officialLink": "https://ojee.nic.in/notices/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-07T11:29:02.614Z",
+    "lastUpdatedDate": "2026-12-13T19:30:17.160Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OJEE:a89f1e17e92a47ca",
+        "title": "URGENT NOTICE REGARDING BAMS COUNSELLING",
+        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/20261213226454776.pdf",
+        "date": "13/12/2026",
+        "sortTs": null,
+        "source": "OJEE",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-13T19:30:17.160Z"
+      },
       {
         "id": "OJEE:35464f4f4aa694d9",
         "title": "NOTICE FOR MD/MS AYURVEDA",
@@ -5143,16 +5153,6 @@
         "source": "OJEE",
         "batchIndex": 0,
         "detectedAt": "2026-11-11T17:51:44.995Z"
-      },
-      {
-        "id": "OJEE:ea03796a4cd5fb6a",
-        "title": "TENTATIVE SCHEDULE FOR STRAY VACANCY COUNSELLING AND ADMISSION FOR BHMS/BAMS COURSES",
-        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/202611111324842245.pdf",
-        "date": "11/11/2026",
-        "sortTs": null,
-        "source": "OJEE",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-11T09:50:52.932Z"
       },
       {
         "id": "DME Odisha:f7f24a0fac01aab8",
