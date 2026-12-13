@@ -2400,9 +2400,19 @@
     "category": "state",
     "officialLink": "https://admission.bfuhsonline.ac.in/mbbs_bds/mbbsbds.asp",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-12T11:46:12.926Z",
+    "lastUpdatedDate": "2026-12-13T04:06:26.843Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "dcb0e811f4e4ed93",
+        "title": "Click here to apply online Click here to submit willingness for 6th Round Click here to view willingness list",
+        "link": "https://admission.bfuhsonline.ac.in/pmet26onlineD/main.aspx",
+        "date": "13/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-13T04:06:26.843Z"
+      },
       {
         "id": "36aeb5d78dd30233",
         "title": "Schedule for Special Round for MBBS under NEET - UG 2026 Online Punjab State Counselling",
@@ -2592,16 +2602,6 @@
         "source": "Direct from Website",
         "batchIndex": 1,
         "detectedAt": "2026-10-11T13:19:19.347Z"
-      },
-      {
-        "id": "b06fcc6b5652ffcd",
-        "title": "MBBS/BDS Seat Matrix for 3rd round of online counseling MBBS BDS",
-        "link": "https://admission.bfuhsonline.ac.in/MBBS2026/MBBS%20Seat%20Matrix%20for%203rd%20round.pdf",
-        "date": "07/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-07T15:20:58.802Z"
       }
     ]
   },
@@ -3655,9 +3655,19 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-12T11:51:50.882Z",
+    "lastUpdatedDate": "2026-12-13T04:11:56.665Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:441527d24885f8f3",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 3 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1KSzbjdnp1P5XCLEsEu132N3XHSCzQnoV/view?usp=sharing",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-13T04:11:56.665Z"
+      },
       {
         "id": "OVERALL:73332438324a31a7",
         "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 3 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
@@ -3687,6 +3697,16 @@
         "source": "Direct from Website",
         "batchIndex": 2,
         "detectedAt": "2026-12-12T11:51:50.882Z"
+      },
+      {
+        "id": "PG MEDICAL:441527d24885f8f3",
+        "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 3 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
+        "link": "https://drive.google.com/file/d/1KSzbjdnp1P5XCLEsEu132N3XHSCzQnoV/view?usp=sharing",
+        "date": "12/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 428,
+        "detectedAt": "2026-12-13T04:11:56.665Z"
       },
       {
         "id": "PG MEDICAL:73332438324a31a7",
@@ -3836,26 +3856,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 421,
-        "detectedAt": "2026-12-04T14:09:52.710Z"
-      },
-      {
-        "id": "PG MEDICAL:c80ce6ef153364a6",
-        "title": "NOTICE : ROUND 2 DRAFT ALLOTMENT LIST FOR PG MEDICAL (M.D./M.S.) COURSES - 2026-2027",
-        "link": "https://drive.google.com/file/d/1nGqJvVm4W7CH8BiYeLsueXysvpo5XudP/view?usp=sharing",
-        "date": "04/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 422,
-        "detectedAt": "2026-12-04T14:09:52.710Z"
-      },
-      {
-        "id": "PG MEDICAL:f7f9424b930bbfe9",
-        "title": "PG MEDICAL ADMITTED LIST - ROUND 1 - (2026 - 2027) - SRI VENKATESWARA MEDICAL COLLEGE HOSPITAL & RESEARCH CENTRE",
-        "link": "https://drive.google.com/file/d/11Lul9EqBDBg3aoGEOzFCAEoB7szKNNSS/view?usp=sharing",
-        "date": "04/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 423,
         "detectedAt": "2026-12-04T14:09:52.710Z"
       },
       {
