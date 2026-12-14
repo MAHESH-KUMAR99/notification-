@@ -2188,9 +2188,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-12T11:46:31.046Z",
+    "lastUpdatedDate": "2026-12-14T08:42:18.766Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "ff4623f7322a4724",
+        "title": "14-12-2026: MPT CQ Phase-I College wise allotments -2026-27",
+        "link": "https://drntr.uhsap.in/index/notification/20261214133311633.pdf",
+        "date": "14/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-14T08:42:18.766Z"
+      },
       {
         "id": "a9875df10dec1ada",
         "title": "12-12-2026: PG Medical - 2026-27 - In-Service Final FREE EXIT NOTIFICATION",
@@ -2380,16 +2390,6 @@
         "source": "Direct from Website",
         "batchIndex": 12,
         "detectedAt": "2026-12-11T21:47:51.930Z"
-      },
-      {
-        "id": "cdabe3fe1eb063d2",
-        "title": "25-11-2026: UG AYUSH Courses 2026-27 - MQ - Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ- Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ & MQ - Notification for Re-Inviting Online Application MDS MQ 2026-27 - Web Options Notification for Stray vacancy Round-1 MDS CQ 2026-27 - Web Options Notification for Stray vacancy Round-1 PG (Dental) CQ 2026-27 - List of Not Reported Candidates after Stray Vacancy Round Counselling PG (Dental) MQ 2026-27 - Addendum to Stray Eligible candidates List MPTCET 2026-27 - RANK WISE RESULTS PG (Medical) CQ 2026-27 - MRC List of In-service Phase-II PG (Medical) CQ 2026-27 - MRC List of Non-service Phase-II PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (Non-service) PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (In-service) MD(Homoeo) & MD(Ayurveda) Phase-I Web options Notification 2026-27 MD(Ayurveda) Final Merit List 2026-27 MD(Homoeo) Final Merit List 2026-27 MD(Ayurveda) SVU Region Seat Matrix 2026-27 MD(Ayurveda) AU region Seat Matrix 2026-27 MD(Ayurveda) SVU Net 2026-27 MD(Ayurveda) AU Net 2026-27",
-        "link": "https://drntr.uhsap.in/index/notification/20261125194651210.pdf",
-        "date": "25/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 13,
-        "detectedAt": "2026-12-12T11:46:31.046Z"
       }
     ]
   },
