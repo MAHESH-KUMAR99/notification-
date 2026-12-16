@@ -217,9 +217,19 @@
     "category": "central",
     "officialLink": "https://mcc.nic.in/ug-medical-counselling/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-09T23:14:25.314Z",
+    "lastUpdatedDate": "2026-12-16T14:03:46.042Z",
     "pinned": true,
     "notices": [
+      {
+        "id": "63b970a00bf7322c",
+        "title": "Final allotment Result for Second Stray Vacancy Round of ug counselling 2026 for MBBS",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261215976763153.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:03:46.042Z"
+      },
       {
         "id": "d7b9748181a7ab33",
         "title": "CLEAR VACANCY SECOND STRAY VACANCY ROUND OF UG COUNSELLING 2026 FOR MBBS",
@@ -409,16 +419,6 @@
         "source": "Direct from Website",
         "batchIndex": 1,
         "detectedAt": "2026-09-30T18:19:19.167Z"
-      },
-      {
-        "id": "18589b6df992bb10",
-        "title": "VIRTUAL VACANCY ROUND 3 (MBBS BDS B.SC NURSING) – UG COUNSELLING 2026",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/09/20260925310985535.pdf",
-        "date": "25/09/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-09-25T11:41:54.575Z"
       }
     ]
   },
@@ -998,9 +998,79 @@
     "category": "state",
     "officialLink": "https://www.medadmgujarat.org/ug/home.aspx",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-11T21:47:31.286Z",
+    "lastUpdatedDate": "2026-12-16T14:03:49.852Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "184a6ad9298e616c",
+        "title": "Rank Wise Result",
+        "link": "https://medadmgujarat.ncode.in/web/UG2026/R7/r7_merit_wiseadm_0402.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:03:49.852Z"
+      },
+      {
+        "id": "a8834de8ee64a72a",
+        "title": "Institute Wise Result",
+        "link": "https://medadmgujarat.ncode.in/web/UG2026/R7/r7_instwiseadm_0402.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T14:03:49.852Z"
+      },
+      {
+        "id": "e20ed6a56c054e83",
+        "title": "Last Rank",
+        "link": "https://medadmgujarat.ncode.in/web/UG2026/R7/r7_last_merit_mopwise_0402.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-16T14:03:49.852Z"
+      },
+      {
+        "id": "8ca6b654994c947d",
+        "title": "Procedure for Admission Confirmation",
+        "link": "https://medadmgujarat.ncode.in/web/UG2026/R7/Procedure%20for%20Admission%20Confirmation%20for%20Round%207_2026.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 4,
+        "detectedAt": "2026-12-16T14:03:49.852Z"
+      },
+      {
+        "id": "371d92c1b9d871b8",
+        "title": "Appointment for reporting and submission of original documents is available only at the GMERS Medical College, Gandhinagar Help Centre.",
+        "link": null,
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 10,
+        "detectedAt": "2026-12-16T14:03:49.852Z"
+      },
+      {
+        "id": "3f7e79990614ea33",
+        "title": "Admission confirmation will be considered only for students who have paid the prescribed tuition fee at the HDFC bank branch(es) specifically designated by the Admission Committee. Payments made at any other HDFC bank branch will not be considered for confirmation of admission.",
+        "link": null,
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 11,
+        "detectedAt": "2026-12-16T14:03:49.852Z"
+      },
+      {
+        "id": "3e81f96c4d50c5eb",
+        "title": "List of the candidates removed from MBBS BDS merit list due to Alloted in All India Quota Second Stray Vacancy round. (list provided by the MCC, New Delhi)",
+        "link": "https://medadmgujarat.ncode.in/web/UG2026/R7/AIQ_Alloted.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 12,
+        "detectedAt": "2026-12-16T14:03:49.852Z"
+      },
       {
         "id": "c4e0309e55e54bf3",
         "title": "જે ઉમેદવારોએ તા. 30/11/2026 થી તા. 10/12/2026 દરમિયાન રિફંડ રાઉન્ડ-01માં ફી તથા સિક્યુરિટી ડિપોઝિટના રિફંડ માટે પોતાના બેંક ખાતાની વિગતો ભરેલ છે, તેવા ઉમેદવારોની રિફંડની પ્રક્રિયા હાલ ચાલુ છે. આથી, આવા તમામ ઉમેદવારોને જણાવવામાં આવે છે કે તેઓએ પોતાના બેંક ખાતામાં રિફંડની રકમ તા. 25/12/2026 પછી ચકાસી લેવી. રિફંડ રાઉન્ડ-01ની પ્રક્રિયા પૂર્ણ થયા બાદ જ રિફંડ રાઉન્ડ-02 શરૂ કરવામાં આવશે. તમામ ઉમેદવારોએ આ બાબતની નોંધ લેવી.",
@@ -1138,76 +1208,6 @@
         "source": "Direct from Website",
         "batchIndex": 10,
         "detectedAt": "2026-11-30T16:00:24.909Z"
-      },
-      {
-        "id": "2bee8aace0c606ba",
-        "title": "List of candidates whose Refundable Security Deposit is forfeited (UG MBBS/BDS 2026)",
-        "link": "https://medadmgujarat.ncode.in/web/UG2026/REFUND/Forfite_Student_List.pdf",
-        "date": "30/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 11,
-        "detectedAt": "2026-11-30T16:00:24.909Z"
-      },
-      {
-        "id": "0bd1a17913d2dca7",
-        "title": "Final Institute Wise Admitted Candidate List",
-        "link": "https://medadmgujarat.ncode.in/web/UG2026/R6/final_instwiseadm.pdf",
-        "date": "25/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-25T23:14:14.193Z"
-      },
-      {
-        "id": "63dc7d6a080671a7",
-        "title": "Advertisement for Allotment and Reporting of Round 6 for BDS",
-        "link": "https://medadmgujarat.ncode.in/web/UG2026/R6/Adv.%20Round%206%20for%20BDS%20[2026-27]%20-%20Allotment%20&%20Reporting.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-21T06:20:04.172Z"
-      },
-      {
-        "id": "a569d2780d76a692",
-        "title": "Rank Wise Result",
-        "link": "https://medadmgujarat.ncode.in/web/UG2026/R6/r6_merit_wiseadm_0553.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-21T06:20:04.172Z"
-      },
-      {
-        "id": "2b403430e24e45af",
-        "title": "Institute Wise Result",
-        "link": "https://medadmgujarat.ncode.in/web/UG2026/R6/r6_instwiseadm_0553.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-21T06:20:04.172Z"
-      },
-      {
-        "id": "aad8d52fc14c5762",
-        "title": "Last Rank",
-        "link": "https://medadmgujarat.ncode.in/web/UG2026/R6/r6_last_merit_mopwise_0553.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 3,
-        "detectedAt": "2026-11-21T06:20:04.172Z"
-      },
-      {
-        "id": "a62c5bca17a3f597",
-        "title": "Procedure for Admission Confirmation",
-        "link": "https://medadmgujarat.ncode.in/web/UG2026/R6/Procedure%20for%20Admission%20Confirmation%20for%20Round%206_2026.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 5,
-        "detectedAt": "2026-11-21T06:20:04.172Z"
       },
       {
         "id": "Rules & Notification:f555d73cb83dce1e",
@@ -1420,9 +1420,39 @@
     "category": "state",
     "officialLink": "https://tnmedicalselection.net/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-10T11:29:01.270Z",
+    "lastUpdatedDate": "2026-12-16T14:04:08.599Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "991a1527f7386530",
+        "title": "92.5% - CLICK HERE TO DOWNLOAD ALLOTMENT ORDER FOR SPEICAL STRAY ROUND II ONLINE COUNSELLING OF MBBS COURSE (GOVERNMENT / MANAGEMENT QUOTA) 2026 - 2027 SESSION)",
+        "link": "https://counug.tnmedicalonline.co.in/ugmedgqstray/",
+        "date": null,
+        "sortTs": 1797292800000,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:04:08.599Z"
+      },
+      {
+        "id": "52508c138217f59d",
+        "title": "GQ92.5 - Provisional List of Candidates allotted for MBBS (Government Quota) Course Session :2026 - 2027 on - 15.12.2026",
+        "link": "https://tnmedicalselection.net/news/15122026013011.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T14:04:08.599Z"
+      },
+      {
+        "id": "035334d7b02811b3",
+        "title": "MQ - Provisional List of Candidates allotted for MBBS (Management Quota) Course Session :2026 - 2027 on - 15.12.2026",
+        "link": "https://tnmedicalselection.net/news/15122026012955.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-16T14:04:08.599Z"
+      },
       {
         "id": "a0bfe0ac49ecdce2",
         "title": "92.5% - CLICK HERE FOR SPEICAL STRAY ROUND II ONLINE COUNSELLING OF MBBS COURSE (GOVERNMENT / MANAGEMENT QUOTA) 2026 - 2027 SESSION)",
@@ -1592,36 +1622,6 @@
         "source": "Direct from Website",
         "batchIndex": 1,
         "detectedAt": "2026-11-03T16:29:10.039Z"
-      },
-      {
-        "id": "b4b8a90fff882a45",
-        "title": "TENTATIVE VACANCY FOR MBBS/BDS DEGREE COURSE 2026-2027 AS ON 04-11-2026",
-        "link": "https://tnmedicalselection.net/news/03112026235807.pdf",
-        "date": "03/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-04T09:42:46.579Z"
-      },
-      {
-        "id": "05ee7ac6878073be",
-        "title": "TENTATIVE VACANCY POSITION FOR MBBS/BDS (GOVERNMENT QUOTA 7.5% RESERVATION) COURSE 2026-2027 SESSION ON 03-11-2026",
-        "link": "https://tnmedicalselection.net/news/03112026235706.pdf",
-        "date": "03/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 3,
-        "detectedAt": "2026-11-04T09:42:46.579Z"
-      },
-      {
-        "id": "3671c53c74114ea1",
-        "title": "GQ7.5 - Provisional List of Candidates allotted for MBBS/BDS (7.5% Reservation Government School Students) Course Session :2026 - 2027 on - 22.10.2026",
-        "link": "https://tnmedicalselection.net/news/22102026010006.pdf",
-        "date": "22/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-22T10:29:43.773Z"
       }
     ]
   },
@@ -2188,9 +2188,29 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-14T08:42:18.766Z",
+    "lastUpdatedDate": "2026-12-16T14:04:10.623Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "f0f82e55a9849c5d",
+        "title": "16-12-2026: UG AYUSH Courses 2026-27 - AIQ & MQ - Special Stray Vacancy Round Web Options Notification Allied and Healthcare Courses 2026-27 - CQ - List of Not-Reported Candidates after Phase-II of Counselling UG AYUSH Courses 2026-27 - CQ - Special Stray Vacancy Round College Wise Allotments",
+        "link": "https://drntr.uhsap.in/index/notification/20261216175423713.pdf",
+        "date": "16/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:04:10.623Z"
+      },
+      {
+        "id": "8fcfa9e35c134671",
+        "title": "15-12-2026: Allied and Healthcare Courses 2026-27 - CQ - Mop-Up Round (Phase-III) Web Options Notification MBBS MQ SECOND STRAY ROUND COLLEGE WISE ALLOTMENT PG (Medical) CQ 2026-27 - List of Candidates who availed Free Exit after Phase-II Counselling (In-service)",
+        "link": "https://drntr.uhsap.in/index/notification/20261215175715890.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T14:04:10.623Z"
+      },
       {
         "id": "ff4623f7322a4724",
         "title": "14-12-2026: MPT CQ Phase-I College wise allotments -2026-27",
@@ -2200,6 +2220,16 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-12-14T08:42:18.766Z"
+      },
+      {
+        "id": "039ccd792bfd3fc0",
+        "title": "14-12-2026: UG AYUSH Courses 2026-27 - CQ- Special Stray Vacancy Round Web Options Notification MBBS & BDS-MQ-2026-27-PROVISIONAL MERIT POSITION OF APPLIED CANDIDATES -AFTER VERIFICATION OF UPLOADED CERTIFICATES VIDE THIS OFFICE NOTIFICATION DT.11-12-2026 MPT CQ Phase-I College wise allotments -2026-27",
+        "link": "https://drntr.uhsap.in/index/notification/20261214165854420.pdf",
+        "date": "14/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-16T14:04:10.623Z"
       },
       {
         "id": "a9875df10dec1ada",
@@ -2360,36 +2390,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-11-25T23:14:35.179Z"
-      },
-      {
-        "id": "f56bcc881c8daa62",
-        "title": "25-11-2026: UG AYUSH Courses 2026-27 - AIQ & MQ - Notification for Re-Inviting Online Application MDS MQ 2026-27 - Web Options Notification for Stray vacancy Round-1 MDS CQ 2026-27 - Web Options Notification for Stray vacancy Round-1 PG (Dental) CQ 2026-27 - List of Not Reported Candidates after Stray Vacancy Round Counselling PG (Dental) MQ 2026-27 - Addendum to Stray Eligible candidates List MPTCET 2026-27 - RANK WISE RESULTS PG (Medical) CQ 2026-27 - MRC List of In-service Phase-II PG (Medical) CQ 2026-27 - MRC List of Non-service Phase-II PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (Non-service) PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (In-service) MD(Homoeo) & MD(Ayurveda) Phase-I Web options Notification 2026-27 MD(Ayurveda) Final Merit List 2026-27 MD(Homoeo) Final Merit List 2026-27 MD(Ayurveda) SVU Region Seat Matrix 2026-27 MD(Ayurveda) AU region Seat Matrix 2026-27 MD(Ayurveda) SVU Net 2026-27 MD(Ayurveda) AU Net 2026-27 MD(Homoeo) SVU Region Seat Matrix 2026-27 MD(Homoeo) AU Region Seat Matrix 2026-27 MD(Homoeo) SVU Net 2026-27 MD(Homoeo) AU Net 2026-27",
-        "link": "https://drntr.uhsap.in/index/notification/20261125190447020.pdf",
-        "date": "25/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-25T14:10:59.831Z"
-      },
-      {
-        "id": "9c3c3dcce213a57b",
-        "title": "25-11-2026: UG AYUSH Courses 2026-27 - MQ - Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ- Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ & MQ - Notification for Re-Inviting Online Application MDS MQ 2026-27 - Web Options Notification for Stray vacancy Round-1 MDS CQ 2026-27 - Web Options Notification for Stray vacancy Round-1 PG (Dental) CQ 2026-27 - List of Not Reported Candidates after Stray Vacancy Round Counselling PG (Dental) MQ 2026-27 - Addendum to Stray Eligible candidates List MPTCET 2026-27 - RANK WISE RESULTS PG (Medical) CQ 2026-27 - MRC List of In-service Phase-II PG (Medical) CQ 2026-27 - MRC List of Non-service Phase-II PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (Non-service) PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (In-service) MD(Homoeo) & MD(Ayurveda) Phase-I Web options Notification 2026-27 MD(Ayurveda) Final Merit List 2026-27 MD(Homoeo) Final Merit List 2026-27 MD(Ayurveda) SVU Region Seat Matrix 2026-27 MD(Ayurveda) AU region Seat Matrix 2026-27 MD(Ayurveda) SVU Net 2026-27 MD(Ayurveda) AU Net 2026-27 MD(Homoeo) SVU Region Seat Matrix 2026-27 MD(Homoeo) AU Region Seat Matrix 2026-27 MD(Homoeo) SVU Net 2026-27",
-        "link": "https://drntr.uhsap.in/index/notification/20261125194651210.pdf",
-        "date": "25/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 11,
-        "detectedAt": "2026-12-10T11:29:08.292Z"
-      },
-      {
-        "id": "83331fa973bcbb8c",
-        "title": "25-11-2026: UG AYUSH Courses 2026-27 - MQ - Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ- Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ & MQ - Notification for Re-Inviting Online Application MDS MQ 2026-27 - Web Options Notification for Stray vacancy Round-1 MDS CQ 2026-27 - Web Options Notification for Stray vacancy Round-1 PG (Dental) CQ 2026-27 - List of Not Reported Candidates after Stray Vacancy Round Counselling PG (Dental) MQ 2026-27 - Addendum to Stray Eligible candidates List MPTCET 2026-27 - RANK WISE RESULTS PG (Medical) CQ 2026-27 - MRC List of In-service Phase-II PG (Medical) CQ 2026-27 - MRC List of Non-service Phase-II PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (Non-service) PG (Medical) CQ 2026-27 - Phase-II College Wise Provisional Allotments List (In-service) MD(Homoeo) & MD(Ayurveda) Phase-I Web options Notification 2026-27 MD(Ayurveda) Final Merit List 2026-27 MD(Homoeo) Final Merit List 2026-27 MD(Ayurveda) SVU Region Seat Matrix 2026-27 MD(Ayurveda) AU region Seat Matrix 2026-27 MD(Ayurveda) SVU Net 2026-27 MD(Ayurveda) AU Net 2026-27 MD(Homoeo) SVU Region Seat Matrix 2026-27 MD(Homoeo) AU Region Seat Matrix 2026-27",
-        "link": "https://drntr.uhsap.in/index/notification/20261125194651210.pdf",
-        "date": "25/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 12,
-        "detectedAt": "2026-12-11T21:47:51.930Z"
       }
     ]
   },
@@ -2400,9 +2400,19 @@
     "category": "state",
     "officialLink": "https://admission.bfuhsonline.ac.in/mbbs_bds/mbbsbds.asp",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-13T04:06:26.843Z",
+    "lastUpdatedDate": "2026-12-16T14:04:00.687Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "4f25f2e673bc108a",
+        "title": "Merit list of Special Round of MBBS Click here to fill online choices for Special Round of online counselling for MBBS/BDS under NEET UG 2026",
+        "link": "https://admission.bfuhsonline.ac.in/MBBS2026/Merit%20List%20of%20Special%20Round_6th%20of%20MBBS.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:04:00.687Z"
+      },
       {
         "id": "dcb0e811f4e4ed93",
         "title": "Click here to apply online Click here to submit willingness for 6th Round Click here to view willingness list",
@@ -2592,16 +2602,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-10-10T12:55:32.417Z"
-      },
-      {
-        "id": "a4b362fa299aec14",
-        "title": "Provisional Allotment of Result of 3rd Round of Online Counselling MBBS/BDS course, Session 2026",
-        "link": "https://admission.bfuhsonline.ac.in/MBBS2026/Provisional%20Allotment%20of%203rd%20Round%20Result%2010.10.26.pdf",
-        "date": "10/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-10-11T13:19:19.347Z"
       }
     ]
   },
@@ -2804,9 +2804,69 @@
     "category": "state",
     "officialLink": "https://bceceboard.bihar.gov.in/UGMACIndex.php",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-11T21:51:28.312Z",
+    "lastUpdatedDate": "2026-12-16T14:08:25.969Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "Latest Updates:e7983ae09c8e28d3",
+        "title": "Notice for Schedule of Stray Vacancy Round-I Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/21 Dated 15.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_21.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:08:25.969Z"
+      },
+      {
+        "id": "Latest Updates:80bdfe7b9814d4de",
+        "title": "Schedule for Stray Vacancy Round-I Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[UNANI])-2026/20 Dated 15.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_20.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T14:08:25.969Z"
+      },
+      {
+        "id": "Latest Updates:500986804bc4ef2c",
+        "title": "Notice for Schedule of Stray Vacancy Round-I Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/19 Dated 15.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_19.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-16T14:08:25.969Z"
+      },
+      {
+        "id": "Latest Updates:59c9eb1214cea304",
+        "title": "Schedule for Stray Vacancy Round-I Counselling of PGMAC[AYURVEDA]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/18 Dated 15.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_18.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 3,
+        "detectedAt": "2026-12-16T14:08:25.969Z"
+      },
+      {
+        "id": "Latest Updates:dc3b0dc00544fc20",
+        "title": "Notice for Schedule of Stray Vacancy Round-I Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/17 Dated 15.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_17.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 4,
+        "detectedAt": "2026-12-16T14:08:25.969Z"
+      },
+      {
+        "id": "Latest Updates:bee921a6f040bdae",
+        "title": "Schedule for Stray Vacancy Round-I Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/16 Dated 15.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_16.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 5,
+        "detectedAt": "2026-12-16T14:08:25.969Z"
+      },
       {
         "id": "Latest Updates:adcd03a47dc68b03",
         "title": "Important Notice for Online Application Form and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-III(Adv. No. BCECEB[UGMAC(Ayush)]-2026/14 Dated 11.12.2026)",
@@ -2946,66 +3006,6 @@
         "source": "Latest Updates",
         "batchIndex": 0,
         "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:703947cb1dda127e",
-        "title": "Details for Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-2(Adv. No. BCECEB[UGMAC(Ayush)]-2026/11 Dated 24.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_11.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:e5a458c748b48801",
-        "title": "Schedule for Round-2 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/09 Dated 24.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_09.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:4d2f90b6741d0406",
-        "title": "Schedule for Round-2 Counselling of PGMAC[HOMEOPATH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/08 Dated 24.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_08.pdf",
-        "date": "24/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 3,
-        "detectedAt": "2026-11-24T20:51:52.262Z"
-      },
-      {
-        "id": "Latest Updates:5fc55a142f5790d9",
-        "title": "Provisional Merit List of Eligible and Not Eligible Candidates for the Post of DENTISTRY after Document Verification of Senior Resident / Tutor Under Health Department (Adv. No. BCECEB(Health(SR))-2026(II)/07 Dated 23.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_2SR26_07.pdf",
-        "date": "23/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-23T12:18:33.041Z"
-      },
-      {
-        "id": "Latest Updates:cda34fc9f0ebc027",
-        "title": "Revised Schedule for Registration-cum-Choice Filling for Post Graduate Degree [PGMAC (Ayush)]-2026 for MD (AYURVEDA) on the basis of AIAPGET[AYUSH]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/07 Dated 21.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_07.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-21T14:57:42.800Z"
-      },
-      {
-        "id": "Latest Updates:fe96096102443dd5",
-        "title": "Important Notice Sechedule for PGMAC-2026 Round-2 Counselling (Adv. No. BCECEB(PGMAC)-2026/05 Dated 21.11.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_05.pdf",
-        "date": "21/11/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-21T14:57:42.800Z"
       },
       {
         "id": "UGMAC:8518f5decd9a1e07",
@@ -3655,9 +3655,29 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-13T04:11:56.665Z",
+    "lastUpdatedDate": "2026-12-16T14:09:53.879Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:5289e78b1b3156ef",
+        "title": "NOTICE : SPECIAL STRAY-3 ROUND REGISTRATION FOR UG NEET- B.A.M.S. COURSE AT RGAMC, MAHE FOR VACANCIES UNDER GOVERNMENT QUOTA / MANAGEMENT QUOTA & FRESH APPLICATION FOR B.A.M.S. (G.Q./M.Q)",
+        "link": "https://drive.google.com/file/d/1tFqtgaP1aFm4-ZRvA51A2DhsQoRsi6Qg/view?usp=sharing",
+        "date": "14/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:09:53.879Z"
+      },
+      {
+        "id": "UG NEET:5289e78b1b3156ef",
+        "title": "NOTICE : SPECIAL STRAY-3 ROUND REGISTRATION FOR UG NEET- B.A.M.S. COURSE AT RGAMC, MAHE FOR VACANCIES UNDER GOVERNMENT QUOTA / MANAGEMENT QUOTA & FRESH APPLICATION FOR B.A.M.S. (G.Q./M.Q)",
+        "link": "https://drive.google.com/file/d/1tFqtgaP1aFm4-ZRvA51A2DhsQoRsi6Qg/view?usp=sharing",
+        "date": "14/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 666,
+        "detectedAt": "2026-12-16T14:09:53.879Z"
+      },
       {
         "id": "OVERALL:441527d24885f8f3",
         "title": "NOTICE : EXTENSION OF LAST DATE FOR ROUND 3 REGISTRATION FOR PG MEDICAL (M.D./M.S) COURSES",
@@ -3836,26 +3856,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 1,
-        "detectedAt": "2026-12-04T14:09:52.710Z"
-      },
-      {
-        "id": "OVERALL:f7f9424b930bbfe9",
-        "title": "PG MEDICAL ADMITTED LIST - ROUND 1 - (2026 - 2027) - SRI VENKATESWARA MEDICAL COLLEGE HOSPITAL & RESEARCH CENTRE",
-        "link": "https://drive.google.com/file/d/11Lul9EqBDBg3aoGEOzFCAEoB7szKNNSS/view?usp=sharing",
-        "date": "04/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "detectedAt": "2026-12-04T14:09:52.710Z"
-      },
-      {
-        "id": "PG MEDICAL:90c915c3255f8552",
-        "title": "ROUND 2 DRAFT ALLOTMENT LIST OF PG MEDICAL COURSES - (2026 - 2027)",
-        "link": "https://drive.google.com/file/d/1ccnruTkINV5I3VRyRplqzdhHhoYGxCd0/view?usp=sharing",
-        "date": "04/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 421,
         "detectedAt": "2026-12-04T14:09:52.710Z"
       },
       {
@@ -4719,7 +4719,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-12T11:47:52.332Z",
+    "lastUpdatedDate": "2026-12-16T14:05:21.799Z",
     "pinned": false,
     "notices": [
       {
@@ -4951,9 +4951,19 @@
     "category": "state",
     "officialLink": "https://ojee.nic.in/notices/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-13T19:30:17.160Z",
+    "lastUpdatedDate": "2026-12-16T14:09:43.298Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OJEE:61a1c38841b97636",
+        "title": "URGENT REVISED NOTICE REGARDING BAMS COUNSELLING",
+        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/12/202612151989277056.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "OJEE",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:09:43.298Z"
+      },
       {
         "id": "OJEE:a89f1e17e92a47ca",
         "title": "URGENT NOTICE REGARDING BAMS COUNSELLING",
@@ -5143,16 +5153,6 @@
         "source": "OJEE",
         "batchIndex": 1,
         "detectedAt": "2026-11-16T20:57:25.140Z"
-      },
-      {
-        "id": "OJEE:68143b8e3009678e",
-        "title": "VACANCY AFTER 3rd ROUND BAMS/BHMS",
-        "link": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2026/11/20261111722402636.pdf",
-        "date": "11/11/2026",
-        "sortTs": null,
-        "source": "OJEE",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-11T17:51:44.995Z"
       },
       {
         "id": "DME Odisha:f7f24a0fac01aab8",
@@ -6491,9 +6491,49 @@
     "category": "state",
     "officialLink": "https://fmsc.du.ac.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-11-27T18:54:22.324Z",
+    "lastUpdatedDate": "2026-12-16T14:08:31.318Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "3124c3108ac29bbd",
+        "title": "UG(BHMS) - Result for Special Round of Counselling for admission under 85% Delhi Quota for the session 2026-27 as per merit in order of All India Rank (AIR).",
+        "link": "https://storage.googleapis.com/dudocsfmsc/1797331672405-UG_BHMS.pdf",
+        "date": null,
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:08:31.318Z"
+      },
+      {
+        "id": "04a8b3292cd671d9",
+        "title": "UG(BUMS) - Result for Special Round of Counselling for admission under 85% Delhi Quota for the session 2026-27 as per merit in order of All India Rank (AIR).",
+        "link": "https://storage.googleapis.com/dudocsfmsc/1797331677497-UG_BUMS.pdf",
+        "date": null,
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T14:08:31.318Z"
+      },
+      {
+        "id": "32303ad2e0f79f44",
+        "title": "UG(BAMS) - Result for Special Round of Counselling for admission under 85% Delhi Quota for the session 2026-27 as per merit in order of All India Rank (AIR).",
+        "link": "https://storage.googleapis.com/dudocsfmsc/1797331666579-UG_BAMS.pdf",
+        "date": null,
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-16T14:08:31.318Z"
+      },
+      {
+        "id": "69bb09c0718d7f2f",
+        "title": "UG(BAMS/BUMS/BHMS)- Admission Notice for Special Round of Counselling Schedule for Academic Session 2026-2027.",
+        "link": "https://storage.googleapis.com/dudocsfmsc/1797331660975-ADMISSION_SCHEDULE_FOR_SPECIAL_ROUND.pdf",
+        "date": null,
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 3,
+        "detectedAt": "2026-12-16T14:08:31.318Z"
+      },
       {
         "id": "ec191197cd5af0cc",
         "title": "UG(BAMS/BUMS)- Admission Notice for 3rd SVR Round of Counselling Schedule for Academic Session 2026-2027.",
@@ -6653,46 +6693,6 @@
         "source": "Direct from Website",
         "batchIndex": 2,
         "detectedAt": "2026-11-11T17:50:33.112Z"
-      },
-      {
-        "id": "4068f40b3556ba1d",
-        "title": "Cancellation/withdrawn of admission/allotment of the Candidates declared Ineligible by AACCC for the Academic Session 2026–27.",
-        "link": "https://storage.googleapis.com/dudocsfmsc/1793792035347-NOTIFICATION_-_CANCELLATION_OF_ADMISSION_OF_THE_CANDIATES_DELCARED_IN_INELIGIBLE_BY_AACCC.pdf",
-        "date": null,
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-04T17:55:35.803Z"
-      },
-      {
-        "id": "9b5e3386a4fee0a0",
-        "title": "UG(BUMS)- Result of 2nd Round of Counselling for admission under 85% Delhi Quota for the session 2026-27 as per merit in order of All India Rank (AIR).",
-        "link": "https://storage.googleapis.com/dudocsfmsc/1793614121997-BUMS_2ND_ROUND_RESULT.pdf",
-        "date": null,
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-02T18:49:12.558Z"
-      },
-      {
-        "id": "74704e5c8d86741c",
-        "title": "UG(BAMS) - Result of 2nd Round of Counselling for admission under 85% Delhi Quota for the session 2026-27 as per merit in order of All India Rank (AIR).",
-        "link": "https://storage.googleapis.com/dudocsfmsc/1793614140365-BAMS_2ND_ROUND_RESULT.pdf",
-        "date": null,
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-02T18:49:12.558Z"
-      },
-      {
-        "id": "9b8268d712092ca2",
-        "title": "UG(BAMS) - Revised result of CW category for 1st Round of Counselling for admission under 85% Delhi Quota for the session 2026-27 as per merit in order of All India Rank (AIR).",
-        "link": "https://storage.googleapis.com/dudocsfmsc/1793175540607-Revised_CW_category_merit_list.pdf",
-        "date": null,
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-28T13:27:36.114Z"
       }
     ]
   },
@@ -6915,9 +6915,29 @@
     "category": "state",
     "officialLink": "https://wbmcc.nic.in/ug-medical-dental-counselling/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-11T21:47:44.002Z",
+    "lastUpdatedDate": "2026-12-16T14:04:08.283Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "0eb0ad9b67e3c6e5",
+        "title": "Urgent Notice dated 15-12-2026",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/12/20261215500357906.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:04:08.283Z"
+      },
+      {
+        "id": "d021a9666e294403",
+        "title": "Provisional List of Candidates for Second Stray Round for MBBS",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/12/202612141782578534.pdf",
+        "date": "14/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T14:04:08.283Z"
+      },
       {
         "id": "530b2b71c9ddacac",
         "title": "Second Stray Round for MBBS Revised Schedule",
@@ -7097,26 +7117,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-10-01T20:27:20.335Z"
-      },
-      {
-        "id": "7822656d04b57518",
-        "title": "Schedule Dated 17-09-2026",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/09/202609171369981926.pdf",
-        "date": "17/09/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 5,
-        "detectedAt": "2026-09-18T05:39:56.494Z"
-      },
-      {
-        "id": "367869921c7a39fc",
-        "title": "Schedule dated 17-09-2026",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/09/202609171369981926.pdf",
-        "date": "17/09/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 5,
-        "detectedAt": "2026-09-17T15:12:58.676Z"
       }
     ]
   },
@@ -7127,9 +7127,49 @@
     "category": "state",
     "officialLink": "https://cee.kerala.gov.in/keam2026/notification",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-11T21:52:58.472Z",
+    "lastUpdatedDate": "2026-12-16T14:09:53.465Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "f2e60f543bfde114",
+        "title": "ADMISSION TO AYURVEDA/HOMOEO/SIDDHA/UNANI/ MEDICAL ALLIED COURSES- THIRD ROUND STRAY VACANCY ALLOTMENT PUBLISHED",
+        "link": "https://cee.kerala.gov.in/keam2026/noti_view/476/Upload1",
+        "date": "16/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T14:09:53.465Z"
+      },
+      {
+        "id": "3c03290a9a06b61b",
+        "title": "ADMISSION TO AYURVEDA [BAMS], HOMOEOPATHY [BHMS], SIDDHA[BSMS] & UNANI[BUMS] COURSES- REVISED FINAL RANK LIST PUBLISHED",
+        "link": "https://cee.kerala.gov.in/keam2026/noti_view/475/Upload1",
+        "date": "16/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T14:09:53.465Z"
+      },
+      {
+        "id": "4549b0279ab99102",
+        "title": "THIRD ROUND STRAY VACANCY ALLOTMENT TO AYURVEDA/HOMOEO/SIDDHA/UNANI AND MEDICAL ALLIED COURSES- FACILITY TO REGISTER NEW OPTIONS",
+        "link": "https://cee.kerala.gov.in/keam2026/noti_view/472/Upload1",
+        "date": "14/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-16T14:09:53.465Z"
+      },
+      {
+        "id": "d9e34fbaf0c1470d",
+        "title": "ADMISSION TO MEDICAL(AYUSH )COURSES- ONLINE FACILITY FOR SUBMISSION OF NEET (UG) -2026 RESULT & RECTIFY DEFECTS IN PHOTO, SIGNATURE, NATIVITY AND NATIONALITY",
+        "link": "https://cee.kerala.gov.in/keam2026/noti_view/471/Upload1",
+        "date": "14/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 3,
+        "detectedAt": "2026-12-16T14:09:53.465Z"
+      },
       {
         "id": "ae283c76c007dea4",
         "title": "ADMISSION TO AYURVEDA(BAMS), HOMOEOPATHY (BHMS), SIDDHA(BSMS) & UNANI(BUMS) COURSES- APPLICATION SUBMISSION FACILITY RE-OPENED FOR STRAY VACANCY ROUND-3",
@@ -7289,46 +7329,6 @@
         "source": "Direct from Website",
         "batchIndex": 1,
         "detectedAt": "2026-11-12T16:46:13.148Z"
-      },
-      {
-        "id": "87fa1bdeab38a786",
-        "title": "ADMISSION TO MBBS COURSES Special Stray Vacancy Filling-Phase 2",
-        "link": "https://cee.kerala.gov.in/keam2026/noti_view/404/Upload1",
-        "date": "12/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "detectedAt": "2026-11-12T16:46:13.148Z"
-      },
-      {
-        "id": "9be939b4a87b9619",
-        "title": "ADMISSION TO MBBS/BDS COURSES -SPECIAL STRAY VACANCY ALLOTMENT PUBLISHED",
-        "link": "https://cee.kerala.gov.in/keam2026/noti_view/397/Upload1",
-        "date": "08/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-08T16:18:54.321Z"
-      },
-      {
-        "id": "9a358df996bfb0f5",
-        "title": "ADMISSION TO MBBS/BDS COURSES - 2026- PROVISIONAL SPECIAL STRAY VACANCY ALLOTMENT PUBLISHED",
-        "link": "https://cee.kerala.gov.in/keam2026/noti_view/394/Upload1",
-        "date": "07/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-07T14:52:33.406Z"
-      },
-      {
-        "id": "fad718aceaaab7ec",
-        "title": "ADMISSION TO AYURVEDA, SIDDHA, HOMOEO, UNANI COURSES- ONLINE FACILITY FOR SUBMISSION OF NEET (UG) -2026 RESULT & RECTIFICATION OF DEFECTS IN PHOTO, SIGNATURE, NATIVITY AND NATIONALITY",
-        "link": "https://cee.kerala.gov.in/keam2026/noti_view/393/Upload1",
-        "date": "07/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-07T14:52:33.406Z"
       }
     ]
   },
