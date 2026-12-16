@@ -6703,9 +6703,29 @@
     "category": "state",
     "officialLink": "https://ipu.admissions.nic.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-11T21:49:52.248Z",
+    "lastUpdatedDate": "2026-12-16T22:20:21.171Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "267bda557daa8746",
+        "title": "SCHEDULE OFFLINE COUNSELLING FOR MASTER OF PROSTHETICS AND ORTHOTICS (MPO) (CODE-109) FOR THE A.S.2026-27_dated-15.12.2026.",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612151003739253.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-16T22:20:21.171Z"
+      },
+      {
+        "id": "ce8a78a771cfb9de",
+        "title": "SCHEDULE OF 2ND ROUND OF OFFLINE COUNSELLING FOR ADMISSION IN POSTGRADUATE AYURVEDA COURSES (CODE-196) (THROUGH AIAPPGET 2026)_dated-15.12.2026.",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612151060886552.pdf",
+        "date": "15/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-16T22:20:21.171Z"
+      },
       {
         "id": "c4a14070ed820c4e",
         "title": "Public Advisory regarding verification of the authenticity and recognition status of educational institutes before seeking admission or engaging in any dealing- reg._dated-11.12.2026",
@@ -6885,26 +6905,6 @@
         "source": "Direct from Website",
         "batchIndex": 1,
         "detectedAt": "2026-11-10T09:31:05.251Z"
-      },
-      {
-        "id": "b2aa6a2253ee69f4",
-        "title": "TENTATIVE VACANT SEAT STATUS IN MBBS (CODE-103) FOR SPECIAL STRAY ROUND_GGSIPU_2026-27",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/11/202611091900410440.pdf",
-        "date": "09/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-09T18:33:36.776Z"
-      },
-      {
-        "id": "295ee6b47bd3547a",
-        "title": "PROVISIONAL LIST OF ALLOTTED CANDIDATES IN ROUND 02 ONLINE COUNSELLING OF MBBS (CODE 103) 2026-27.",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/11/20261109738457181.pdf",
-        "date": "09/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-09T07:47:45.518Z"
       }
     ]
   },
