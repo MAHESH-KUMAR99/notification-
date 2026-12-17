@@ -6915,9 +6915,19 @@
     "category": "state",
     "officialLink": "https://wbmcc.nic.in/ug-medical-dental-counselling/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-16T14:04:08.283Z",
+    "lastUpdatedDate": "2026-12-17T09:26:47.889Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "b8972276b2de9db9",
+        "title": "Second Stray Round for MBBS Revised Schedule",
+        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/12/202612171689323634.pdf",
+        "date": "17/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 5,
+        "detectedAt": "2026-12-17T09:26:47.889Z"
+      },
       {
         "id": "0eb0ad9b67e3c6e5",
         "title": "Urgent Notice dated 15-12-2026",
@@ -7107,16 +7117,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-10-03T17:32:05.671Z"
-      },
-      {
-        "id": "8292df5533b8aa24",
-        "title": "Provisional List of Candidates For Round 3",
-        "link": "https://cdnbbsr.s3waas.gov.in/s3aae8d1e00b15a30e5901227e97ffbef7/uploads/2026/10/2026100117762752.pdf",
-        "date": "01/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-01T20:27:20.335Z"
       }
     ]
   },
