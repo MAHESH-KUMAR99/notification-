@@ -2188,9 +2188,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-18T11:01:01.638Z",
+    "lastUpdatedDate": "2026-12-18T16:44:02.802Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "f68540b3f613616c",
+        "title": "18-12-2026: MBBS26_MQ_SECOND STRAY ROUND-2 SeatAllotment_CollegeWise Allied and Healthcare Courses 2026-27 - CQ - Mop-Up Round (Phase-III) College Wise Allotments MPT Phase-II & Final Web options Notification 2026-27 MPT Not Reported List After Phase-I 2026-27",
+        "link": "https://drntr.uhsap.in/index/notification/20261218173530747.pdf",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-18T16:44:02.802Z"
+      },
       {
         "id": "a4e81ff62991b6f0",
         "title": "18-12-2026: MPT Phase-II & Final Web options Notification 2026-27 (1) MPT Phase-II & Final Web options Notification 2026-27 MPT Not Reported List After Phase-I 2026-27",
@@ -2380,16 +2390,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-11-28T18:07:20.337Z"
-      },
-      {
-        "id": "c09b4914496d0d8c",
-        "title": "28-11-2026: UG AYUSH Courses 2026-27 - AIQ- Stray Vacancy Round 2 College Wise Allotments UG AYUSH Courses 2026-27 - CQ - Stray Vacancy Round 2 College Wise Allotments UG AYUSH Courses 2026-27 - MQ - Stray Vacancy Round 2 College Wise Allotments",
-        "link": "https://drntr.uhsap.in/index/notification/20261128132130471.pdf",
-        "date": "28/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-28T09:59:11.061Z"
       }
     ]
   },
@@ -2400,9 +2400,19 @@
     "category": "state",
     "officialLink": "https://admission.bfuhsonline.ac.in/mbbs_bds/mbbsbds.asp",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-18T11:00:50.705Z",
+    "lastUpdatedDate": "2026-12-18T16:43:56.339Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "0cfb113445f26687",
+        "title": "Click here to download allotment Letter [ for candidates] Click here to verify documents [for Colleges] Click here for Joining/Reporting candidates [for colleges] Candidates can pay tution fee online only if their eligibility is verified by concerned colleges. Important Notice Regarding Special Round of Counselling",
+        "link": "https://bfuhs.smartpad.in/Registration/Default.aspx",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-18T16:43:56.339Z"
+      },
       {
         "id": "24a3bc7dd5f6d53c",
         "title": "Important Notice Regarding Special Round of Counselling",
@@ -2592,16 +2602,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-10-15T09:01:15.972Z"
-      },
-      {
-        "id": "48468e2a681940ee",
-        "title": "Final Result of Provisional Allotment of MBBS/BDS seats in 3rd round of counselling under NEET-UG 2026",
-        "link": "https://admission.bfuhsonline.ac.in/MBBS2026/FinalAllotmentofSeats3rdRounddated11-11-26.pdf",
-        "date": "11/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-11T13:19:19.347Z"
       }
     ]
   },
