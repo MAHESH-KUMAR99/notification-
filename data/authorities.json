@@ -2188,9 +2188,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-17T20:30:07.014Z",
+    "lastUpdatedDate": "2026-12-18T11:01:01.638Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "a4e81ff62991b6f0",
+        "title": "18-12-2026: MPT Phase-II & Final Web options Notification 2026-27 (1) MPT Phase-II & Final Web options Notification 2026-27 MPT Not Reported List After Phase-I 2026-27",
+        "link": "https://drntr.uhsap.in/index/notification/20261218160943197.pdf",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-18T11:01:01.638Z"
+      },
       {
         "id": "198d7256d2d35ec0",
         "title": "17-12-2026: MBBS - 2026-27 - MQ - Notification for web options under Second Stray Round-2 UG AYUSH Courses 2026-27 - MQ - Special Stray Vacancy Round College Wise Allotments UG AYUSH Courses 2026-27 - AIQ - Special Stray Vacancy Round College Wise Allotments MBBS MQ 2026-27 SECURITY DEPOSIT MBBS CQ 2026-27 SECURITY DEPOSIT BDS CQ 2026-27 SECURITY DEPOSIT BDS MQ 2026-27 SECURITY DEPOSIT",
@@ -2380,16 +2390,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-11-28T09:59:11.061Z"
-      },
-      {
-        "id": "a86e3261ef83fc02",
-        "title": "27-11-2026: Allied and Healthcare Courses 2026-27 - CQ - Phase-I College Wise Allotments PG (Medical) MQ 2026-27 - Phase-II College wise Final Allotment List",
-        "link": "https://drntr.uhsap.in/index/notification/20261127144958437.pdf",
-        "date": "27/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-27T18:50:36.028Z"
       }
     ]
   },
@@ -2400,9 +2400,19 @@
     "category": "state",
     "officialLink": "https://admission.bfuhsonline.ac.in/mbbs_bds/mbbsbds.asp",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-17T15:59:43.086Z",
+    "lastUpdatedDate": "2026-12-18T11:00:50.705Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "24a3bc7dd5f6d53c",
+        "title": "Important Notice Regarding Special Round of Counselling",
+        "link": "https://admission.bfuhsonline.ac.in/MBBS2026/Public%20Notice%20dated%2018.12.2026.pdf",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-18T11:00:50.705Z"
+      },
       {
         "id": "add334b625749776",
         "title": "Provisional allotment of NEET-UG, 2026 Special Round of Online Counselling",
@@ -2592,16 +2602,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-10-11T13:19:19.347Z"
-      },
-      {
-        "id": "a8d819db3fdfed7a",
-        "title": "Provisional Allotment of Result of 3rd Round of Online Counselling MBBS/BDS course, Session 2026List of Candidates Debarred from 85% Punjab State Quota Seats",
-        "link": "https://admission.bfuhsonline.ac.in/MBBS2026/Provisional%20Allotment%20of%203rd%20Round%20Result%2010.10.26.pdf",
-        "date": "10/10/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-10-10T17:42:45.276Z"
       }
     ]
   },
@@ -3655,9 +3655,89 @@
     "category": "state",
     "officialLink": "https://centacpuducherry.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-17T20:35:00.460Z",
+    "lastUpdatedDate": "2026-12-18T11:06:06.056Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "OVERALL:c70e34f4aa99b8be",
+        "title": "MBBS SPECIAL STRAY 2 PROVISIONAL ALLOTMENT LIST FOR UG NEET - (2026-27)",
+        "link": "https://drive.google.com/file/d/1dBndvjWEbd7dkgq_AKFCczmtkqYshKl9/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
+      {
+        "id": "OVERALL:a491af98f2bf12de",
+        "title": "NOTICE : SPECIAL STRAY-2 ROUND PROVISIONAL ALLOTMENT LIST FOR M.B.B.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
+        "link": "https://drive.google.com/file/d/1EKUwUdCIXR7RzxEqXkuj5fXYsKFlGTZQ/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
+      {
+        "id": "OVERALL:b4d0e65239e699ee",
+        "title": "SPECIAL STRAY 3 PROVISIONAL ALLOTMENT LIST FOR UG NEET - BAMS AYURVEDA - (2026-27)",
+        "link": "https://drive.google.com/file/d/14nP7a3BRHqmNTFm9vDoRDY_3r0aM3zDy/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 2,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
+      {
+        "id": "OVERALL:f3ddd39c4a3d7677",
+        "title": "NOTICE : SPECIAL STRAY-3 ROUND PROVISIONAL ALLOTMENT LIST FOR B.A.M.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
+        "link": "https://drive.google.com/file/d/1eAKEumolVQ7OtRaei4Let_UZonsCCPdc/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 3,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
+      {
+        "id": "UG NEET:c70e34f4aa99b8be",
+        "title": "MBBS SPECIAL STRAY 2 PROVISIONAL ALLOTMENT LIST FOR UG NEET - (2026-27)",
+        "link": "https://drive.google.com/file/d/1dBndvjWEbd7dkgq_AKFCczmtkqYshKl9/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 679,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
+      {
+        "id": "UG NEET:a491af98f2bf12de",
+        "title": "NOTICE : SPECIAL STRAY-2 ROUND PROVISIONAL ALLOTMENT LIST FOR M.B.B.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
+        "link": "https://drive.google.com/file/d/1EKUwUdCIXR7RzxEqXkuj5fXYsKFlGTZQ/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 680,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
+      {
+        "id": "UG NEET:b4d0e65239e699ee",
+        "title": "SPECIAL STRAY 3 PROVISIONAL ALLOTMENT LIST FOR UG NEET - BAMS AYURVEDA - (2026-27)",
+        "link": "https://drive.google.com/file/d/14nP7a3BRHqmNTFm9vDoRDY_3r0aM3zDy/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 681,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
+      {
+        "id": "UG NEET:f3ddd39c4a3d7677",
+        "title": "NOTICE : SPECIAL STRAY-3 ROUND PROVISIONAL ALLOTMENT LIST FOR B.A.M.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
+        "link": "https://drive.google.com/file/d/1eAKEumolVQ7OtRaei4Let_UZonsCCPdc/view?usp=sharing",
+        "date": "18/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 682,
+        "detectedAt": "2026-12-18T11:06:06.056Z"
+      },
       {
         "id": "OVERALL:cff71d62e69cc8c1",
         "title": "MBBS SPECIAL STRAY 2 DRAFT ALLOTMENT LIST FOR UG NEET - (2026-27)",
@@ -3777,86 +3857,6 @@
         "source": "Direct from Website",
         "batchIndex": 672,
         "detectedAt": "2026-12-17T16:05:48.472Z"
-      },
-      {
-        "id": "UG NEET:74cfb608a8390f26",
-        "title": "NOTICE : SPECIAL STRAY-3 ROUND ELIGIBLE CANDIDATES LIST FOR UG NEET- B.A.M.S. COURSE - 2026-2027",
-        "link": "https://drive.google.com/file/d/1GVoqDJZk_c7b06H3u30zLgklCB6BfaPo/view?usp=sharing",
-        "date": "17/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 673,
-        "detectedAt": "2026-12-17T16:05:48.472Z"
-      },
-      {
-        "id": "UG NEET:cff71d62e69cc8c1",
-        "title": "MBBS SPECIAL STRAY 2 DRAFT ALLOTMENT LIST FOR UG NEET - (2026-27)",
-        "link": "https://drive.google.com/file/d/1ED_JD4ZQ6OteK4UqdKxBevur_nqC7MPM/view?usp=sharing",
-        "date": "17/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 675,
-        "detectedAt": "2026-12-17T20:35:00.460Z"
-      },
-      {
-        "id": "UG NEET:19e5054c68268bea",
-        "title": "NOTICE : SPECIAL STRAY-2 ROUND DRAFT ALLOTMENT LIST FOR UG NEET - M.B.B.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
-        "link": "https://drive.google.com/file/d/1fj1rV1HyMc6rEbFk6fD1nLuTw3Mrt3xQ/view?usp=sharing",
-        "date": "17/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 676,
-        "detectedAt": "2026-12-17T20:35:00.460Z"
-      },
-      {
-        "id": "UG NEET:b291df522f29aabf",
-        "title": "SPECIAL STRAY 3 DRAFT ALLOTMENT LIST FOR UG NEET - BAMS AYURVEDA - (2026-27)",
-        "link": "https://drive.google.com/file/d/1lkKuG_vvOKCXFmVhCjeuMOMqsbt8cXfH/view?usp=sharing",
-        "date": "17/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 677,
-        "detectedAt": "2026-12-17T20:35:00.460Z"
-      },
-      {
-        "id": "UG NEET:928306824ea4c978",
-        "title": "SPECIAL STRAY-3 ROUND - REVISED LIST OF CANDIDATES ELIGIBLE FOR B.A.M.S. UNDER MANAGEMENT QUOTA",
-        "link": "https://drive.google.com/file/d/1k1I__AHU4vNe6xm9SCdBmCRmhG0pOPYF/view?usp=sharing",
-        "date": "17/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 678,
-        "detectedAt": "2026-12-17T20:35:00.460Z"
-      },
-      {
-        "id": "UG NEET:6bc6b208f3c3167b",
-        "title": "NOTICE : SPECIAL STRAY-3 ROUND REVISED LIST OF ELIGIBLE CANDIDATES FOR MANAGEMENT QUOTA & DRAFT ALLOTMENT LIST FOR B.A.M.S. UNDER MANAGEMENT QUOTA FOR THE ACADEMIC YEAR 2026-2027",
-        "link": "https://drive.google.com/file/d/1u7RDpQFfRDdB2bgcfXop1qjMezoEowUZ/view?usp=sharing",
-        "date": "17/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 679,
-        "detectedAt": "2026-12-17T20:35:00.460Z"
-      },
-      {
-        "id": "OVERALL:5289e78b1b3156ef",
-        "title": "NOTICE : SPECIAL STRAY-3 ROUND REGISTRATION FOR UG NEET- B.A.M.S. COURSE AT RGAMC, MAHE FOR VACANCIES UNDER GOVERNMENT QUOTA / MANAGEMENT QUOTA & FRESH APPLICATION FOR B.A.M.S. (G.Q./M.Q)",
-        "link": "https://drive.google.com/file/d/1tFqtgaP1aFm4-ZRvA51A2DhsQoRsi6Qg/view?usp=sharing",
-        "date": "14/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-12-16T14:09:53.879Z"
-      },
-      {
-        "id": "UG NEET:5289e78b1b3156ef",
-        "title": "NOTICE : SPECIAL STRAY-3 ROUND REGISTRATION FOR UG NEET- B.A.M.S. COURSE AT RGAMC, MAHE FOR VACANCIES UNDER GOVERNMENT QUOTA / MANAGEMENT QUOTA & FRESH APPLICATION FOR B.A.M.S. (G.Q./M.Q)",
-        "link": "https://drive.google.com/file/d/1tFqtgaP1aFm4-ZRvA51A2DhsQoRsi6Qg/view?usp=sharing",
-        "date": "14/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 666,
-        "detectedAt": "2026-12-16T14:09:53.879Z"
       },
       {
         "id": "OVERALL:66226d4831aac2eb",
@@ -4719,7 +4719,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-17T16:01:38.814Z",
+    "lastUpdatedDate": "2026-12-18T11:02:10.701Z",
     "pinned": false,
     "notices": [
       {
