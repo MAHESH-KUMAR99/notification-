@@ -2182,9 +2182,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-21T18:44:56.526Z",
+    "lastUpdatedDate": "2026-12-24T15:54:33.665Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "29bcf2cf93f5c9f9",
+        "title": "24-12-2026: MPT MOP-UP Round counselling Web options Notification 2026-27 MPT List of Not Reported candidates after Phase-II",
+        "link": "https://drntr.uhsap.in/index/notification/20261224164854607.pdf",
+        "date": "24/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-24T15:54:33.665Z"
+      },
       {
         "id": "76cf789c4f53131d",
         "title": "21-12-2026: MPT Phase-II College wise Allotments 2026-27",
@@ -2374,16 +2384,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-12-02T04:09:14.683Z"
-      },
-      {
-        "id": "14f87def783f1f2e",
-        "title": "30-11-2026: MBBS-MQ- Notice regarding Refund of Security Deposit 3 lakhs MBBS MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit MBBS MQ 2026-27 Annexure-I List of Eligible candidates for refund of Security Deposit BDS-CQ- Notice regarding Refund of Security Deposit 10 thousand BDS- CQ- 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit BDS- CQ 2026-27 Annexure-I List of Eligible candidates for refund of Security Deposit MD(Homoeo) CQ Phase 1 MRC List 2026-27 MD(Ayurveda) CQ Phase 1 MRC List 2026-27",
-        "link": "https://drntr.uhsap.in/index/notification/20261130175924727.pdf",
-        "date": "30/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-30T16:00:43.001Z"
       }
     ]
   },
@@ -4715,9 +4715,21 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-24T08:31:58.525Z",
+    "lastUpdatedDate": "2026-12-24T15:55:55.068Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "b2a4d4bb146745b9",
+        "title": "24 Dec. 2026: बिलासपुर PPP प्रोजेक्ट (RFP क्र. 2026_DME_136_1) में स्थल निरीक्षण हेतु नोडल अधिकारी नामित करने संबंधी आदेश।.....More",
+        "link": "https://www.cgdme.in/notice.php?id=2409",
+        "date": null,
+        "sortTs": 1798502400000,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "titleEn": "24 Dec. 2026: Order regarding nominating nodal officer for site inspection in Bilaspur PPP Project (RFP no. 2026_DME_136_1)......More",
+        "titleLang": "hi",
+        "detectedAt": "2026-12-24T15:55:55.068Z"
+      },
       {
         "id": "b7c9761ce1faa13a",
         "title": "01 Dec. 2026: नीट पीजी प्रवेश वर्ष 2026 की राज्य स्तरीय काउंसिलिंग के तृतीय चरण हेतु एनआरआई पात्रता का दावा करने वाले अभ्यर्थियों के दस्तावेज सत्यापन संबंधी सूचना.....More",
@@ -4925,18 +4937,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-09-24T18:37:52.955Z"
-      },
-      {
-        "id": "a116d14fe9ca04ec",
-        "title": "30 Sep. 2026: नीट यूजी (MBBS/BDS) 2026 तृतीय चरण काउंसिलिंग हेतु नवीन ऑन-लाईन पंजीयन एवं संस्था चयन (Choice Filling) संबंधी सूचना.....More",
-        "link": "https://www.cgdme.in/notice.php?id=2225",
-        "date": null,
-        "sortTs": 1790640000000,
-        "source": "Direct from Website",
-        "batchIndex": 2,
-        "titleEn": "30 Sep. 2026: Information regarding new online registration and institution selection for NEET UG (MBBS/BDS) 2026 third phase counselling….More",
-        "titleLang": "hi",
-        "detectedAt": "2026-09-30T12:57:04.292Z"
       }
     ]
   },
