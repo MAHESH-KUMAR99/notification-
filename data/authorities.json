@@ -2182,9 +2182,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-24T15:54:33.665Z",
+    "lastUpdatedDate": "2026-12-28T20:41:14.423Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "9a71b2d0486d8c8c",
+        "title": "28-12-2026: MPT MOP-UP Round Counselling College Wise Allotments 2026-27",
+        "link": "https://drntr.uhsap.in/index/notification/20261228172102447.pdf",
+        "date": "28/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-28T20:41:14.423Z"
+      },
       {
         "id": "29bcf2cf93f5c9f9",
         "title": "24-12-2026: MPT MOP-UP Round counselling Web options Notification 2026-27 MPT List of Not Reported candidates after Phase-II",
@@ -2374,16 +2384,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-12-04T05:29:41.596Z"
-      },
-      {
-        "id": "821c044c248a38e0",
-        "title": "01-12-2026: Allied and Healthcare Courses 2026-27 - Notice for Re-uploading Pending Documents BDS-MQ- Notice regarding Refund of Security Deposit 1 lakh BDS- MQ 2026-27 Annexure-II List of NOT Eligible candidates for refund of Security Deposit BDS- MQ 2026-27 Annexure-I List of Eligible candidates for refund of Security Deposit",
-        "link": "https://drntr.uhsap.in/index/notification/20261201181344030.pdf",
-        "date": "01/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-12-02T04:09:14.683Z"
       }
     ]
   },
