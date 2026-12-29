@@ -2798,9 +2798,19 @@
     "category": "state",
     "officialLink": "https://bceceboard.bihar.gov.in/UGMACIndex.php",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-24T08:34:34.740Z",
+    "lastUpdatedDate": "2026-12-29T12:12:08.711Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "Latest Updates:48bfdd10671f39ae",
+        "title": "Important Notice for Stray Vacancy Round-II Counselling of PGMAC[Ayush]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/28 Dated 29.12.2026)",
+        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_28.pdf",
+        "date": "29/12/2026",
+        "sortTs": null,
+        "source": "Latest Updates",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-29T12:12:08.711Z"
+      },
       {
         "id": "Latest Updates:b7d8e2cbb4b7b01d",
         "title": "Corrigendum Regaring Examination for the post of Assistant Manager/Assistant Account officer/Accountant/Quality Controller and Lower Division Clerk in Bihar State Food & Civil Supplies Corporation Limited( Under Food and Consumer Portection Department Govt. of Bihar)(Adv. No. BCECEB(BSFC)-2026/03 Dated 24.12.2026)",
@@ -2989,16 +2999,6 @@
         "sortTs": null,
         "source": "Latest Updates",
         "batchIndex": 0,
-        "detectedAt": "2026-12-05T13:09:30.714Z"
-      },
-      {
-        "id": "Latest Updates:5e40f07d31e49774",
-        "title": "Schedule for Round-3 Counselling of PGMAC[UNANI]-2026 (Adv. No. BCECEB(PGMAC[UNANI])-2026/14 Dated 05.12.2026)",
-        "link": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_14.pdf",
-        "date": "05/12/2026",
-        "sortTs": null,
-        "source": "Latest Updates",
-        "batchIndex": 1,
         "detectedAt": "2026-12-05T13:09:30.714Z"
       },
       {
