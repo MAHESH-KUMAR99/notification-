@@ -1414,9 +1414,19 @@
     "category": "state",
     "officialLink": "https://tnmedicalselection.net/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-16T14:04:08.599Z",
+    "lastUpdatedDate": "2026-12-30T16:28:25.272Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "d2a857069be796bb",
+        "title": "PROVISONAL LIST OF ELIGIBLE CANDIDATES FOR REFUND OF SECURITY DEPOSIT MBBS-BDS 2026-2027 SESSION",
+        "link": "https://tnmedicalselection.net/news/30122026034920.pdf",
+        "date": "30/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-30T16:28:25.272Z"
+      },
       {
         "id": "991a1527f7386530",
         "title": "92.5% - CLICK HERE TO DOWNLOAD ALLOTMENT ORDER FOR SPEICAL STRAY ROUND II ONLINE COUNSELLING OF MBBS COURSE (GOVERNMENT / MANAGEMENT QUOTA) 2026 - 2027 SESSION)",
@@ -1606,16 +1616,6 @@
         "source": "Direct from Website",
         "batchIndex": 1,
         "detectedAt": "2026-11-04T09:42:46.579Z"
-      },
-      {
-        "id": "5d979b4419d356ba",
-        "title": "TENTATIVE SPECIAL STRAY VACANCY ROUND COUNSELLING SCHEDULE FOR ADMISSION TO MBBS & BDS DEGREE COURSE in Tamil Nadu Government Medical & Dental Colleges, Government & Management Quota seats in Self Financing Medical & Dental Colleges, State Private Universities 2026-2027 SESSION",
-        "link": "https://tnmedicalselection.net/news/03112026055712.pdf",
-        "date": "03/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
-        "detectedAt": "2026-11-03T16:29:10.039Z"
       }
     ]
   },
@@ -7123,9 +7123,21 @@
     "category": "state",
     "officialLink": "https://cee.kerala.gov.in/keam2026/notification",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-16T14:09:53.465Z",
+    "lastUpdatedDate": "2026-12-30T16:34:35.524Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "badf04efc469ce76",
+        "title": "റീഫണ്ടിന് അർഹതയുള്ള വിദ്യാർത്ഥികൾക്ക് ബാങ്ക് അക്കൗണ്ട് വിവരങ്ങൾ ഓൺലൈനായി സമർപ്പിക്കുന്നതിന് അവസരം നൽകുന്നു.",
+        "link": "https://cee.kerala.gov.in/keam2026/noti_view/489/Upload1",
+        "date": "30/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "titleEn": "Students eligible for refund are given an opportunity to submit their bank account details online.",
+        "titleLang": "ml",
+        "detectedAt": "2026-12-30T16:34:35.524Z"
+      },
       {
         "id": "f2e60f543bfde114",
         "title": "ADMISSION TO AYURVEDA/HOMOEO/SIDDHA/UNANI/ MEDICAL ALLIED COURSES- THIRD ROUND STRAY VACANCY ALLOTMENT PUBLISHED",
@@ -7314,16 +7326,6 @@
         "sortTs": null,
         "source": "Direct from Website",
         "batchIndex": 0,
-        "detectedAt": "2026-11-12T16:46:13.148Z"
-      },
-      {
-        "id": "f1bf5899c69287b4",
-        "title": "ADMISSION TO AYURVEDA [BAMS], HOMOEOPATHY [BHMS], SIDDHA [BSMS] & UNANI [BUMS] COURSES : Revised Rank List and Category-wise Lists (Accommodating New Applicants) Published Provisionally for Verification.",
-        "link": "https://cee.kerala.gov.in/keam2026/noti_view/405/Upload1",
-        "date": "12/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 1,
         "detectedAt": "2026-11-12T16:46:13.148Z"
       }
     ]
