@@ -7123,9 +7123,19 @@
     "category": "state",
     "officialLink": "https://cee.kerala.gov.in/keam2026/notification",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-30T16:34:35.524Z",
+    "lastUpdatedDate": "2026-12-31T18:10:59.106Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "6964cb1ab1e3b016",
+        "title": "FOURTH ROUND STRAY VACANCY ALLOTMENT TO MEDICAL ALLIED COURSES - FACILITY TO REGISTER NEW OPTIONS - LAST CHANCE TO REGISTER OPTIONS",
+        "link": "https://cee.kerala.gov.in/keam2026/noti_view/491/Upload1",
+        "date": "31/12/2026",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2026-12-31T18:10:59.106Z"
+      },
       {
         "id": "badf04efc469ce76",
         "title": "റീഫണ്ടിന് അർഹതയുള്ള വിദ്യാർത്ഥികൾക്ക് ബാങ്ക് അക്കൗണ്ട് വിവരങ്ങൾ ഓൺലൈനായി സമർപ്പിക്കുന്നതിന് അവസരം നൽകുന്നു.",
@@ -7317,16 +7327,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-11-13T18:47:27.654Z"
-      },
-      {
-        "id": "3a18a9856239bd21",
-        "title": "Stray Vacancy Allotment To Ayurveda/Homoeo/Sidha/Unani And Medical Allied Courses (Svr-1) - Option Registration Started",
-        "link": "https://cee.kerala.gov.in/keam2026/noti_view/406/Upload1",
-        "date": "12/11/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-11-12T16:46:13.148Z"
       }
     ]
   },
