@@ -2182,9 +2182,19 @@
     "category": "state",
     "officialLink": "https://drntr.uhsap.in/index/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-28T20:41:14.423Z",
+    "lastUpdatedDate": "2027-01-01T14:51:16.902Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "b5ed7b54eb01a09c",
+        "title": "01-01-2027: PG (Medical) CQ 2026-27 - Notification for inviting Online Applications due to Lowering of Cut-off Percentiles PG (Medical) MQ 2026-27 - Notification for inviting Online Applications due to Lowering of Cut-off Percentiles",
+        "link": "https://drntr.uhsap.in/index/notification/20270101170101723.pdf",
+        "date": "01/01/2027",
+        "sortTs": null,
+        "source": "Direct from Website",
+        "batchIndex": 0,
+        "detectedAt": "2027-01-01T14:51:16.902Z"
+      },
       {
         "id": "9a71b2d0486d8c8c",
         "title": "28-12-2026: MPT MOP-UP Round Counselling College Wise Allotments 2026-27",
@@ -2374,16 +2384,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-12-04T14:04:47.745Z"
-      },
-      {
-        "id": "f8f7035208a17dc4",
-        "title": "03-12-2026: PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (In-service) PG (Medical) MQ 2026-27 - List of Not Reported candidates after Phase-II Counselling PG (Medical) CQ 2026-27 - List of Not Reported candidates after Phase-II Counselling (Non-service)",
-        "link": "https://drntr.uhsap.in/index/notification/20261203124326903.pdf",
-        "date": "03/12/2026",
-        "sortTs": null,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-12-04T05:29:41.596Z"
       }
     ]
   },
@@ -4715,7 +4715,7 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2026-12-24T15:55:55.068Z",
+    "lastUpdatedDate": "2027-01-01T14:52:26.061Z",
     "pinned": false,
     "notices": [
       {
