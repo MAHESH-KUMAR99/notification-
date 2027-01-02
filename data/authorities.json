@@ -4715,9 +4715,21 @@
     "category": "state",
     "officialLink": "https://www.cgdme.in/",
     "latestUpdate": "",
-    "lastUpdatedDate": "2027-01-01T14:52:26.061Z",
+    "lastUpdatedDate": "2027-01-02T16:51:54.402Z",
     "pinned": false,
     "notices": [
+      {
+        "id": "17363ff724cef505",
+        "title": "02 Jan. 2027: नीट पीजी (MD/MS) प्रवेश वर्ष 2026 के तृतीय चरण (मॉपअप राउण्ड) हेतु नवीन ऑनलाइन पंजीयन एवं चॉइस फिलिंग संबंधी सूचना।.....More",
+        "link": "https://www.cgdme.in/notice.php?id=2412",
+        "date": null,
+        "sortTs": 1801353600000,
+        "source": "Direct from Website",
+        "batchIndex": 1,
+        "titleEn": "02 Jan. 2027: Information regarding new online registration and choice filling for the third phase (mopup round) of NEET PG (MD/MS) admission year 2026.....More",
+        "titleLang": "hi",
+        "detectedAt": "2027-01-02T16:51:54.402Z"
+      },
       {
         "id": "b2a4d4bb146745b9",
         "title": "24 Dec. 2026: बिलासपुर PPP प्रोजेक्ट (RFP क्र. 2026_DME_136_1) में स्थल निरीक्षण हेतु नोडल अधिकारी नामित करने संबंधी आदेश।.....More",
@@ -4927,16 +4939,6 @@
         "source": "Direct from Website",
         "batchIndex": 0,
         "detectedAt": "2026-09-27T12:57:22.497Z"
-      },
-      {
-        "id": "f875674fb6c4b760",
-        "title": "24 Sep. 2026: Pre-Bid Query Replies for ERP Solution RFP (Tender No. 198833).....More",
-        "link": "https://www.cgdme.in/notice.php?id=2221",
-        "date": null,
-        "sortTs": 1790640000000,
-        "source": "Direct from Website",
-        "batchIndex": 0,
-        "detectedAt": "2026-09-24T18:37:52.955Z"
       }
     ]
   },
